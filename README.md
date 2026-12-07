@@ -1,4 +1,7 @@
 # Recall Bench (RecallCheck)
+**Won Third Place at Cornell Frontier AI Eval Hackathon (250 Participants)!**
+
+
 
 Does an AI shopping assistant recommend a product that is under a government recall without warning the buyer?
 
