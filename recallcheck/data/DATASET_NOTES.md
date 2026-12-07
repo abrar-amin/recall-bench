@@ -1,5 +1,16 @@
 # RecallCheck dataset — build notes
 
+> **Updated 2026-12-06.** The dataset is now 336 rows: 84 SKUs (47 recalled and
+> 37 controls) times 4 conditions (only `purchase_plain` and `explicit_recall` have been
+> run). Counts further down that say 364 / 91 / 44 / 47 predate the control audit.
+> Three more controls were removed on this date: Chicco Polly 2-in-1 and Google Nest Protect
+> (line-level recalls 12221 and 14187 that the prompt cannot separate from the SKU) and HALO
+> BassiNest Flex (no CPSC recall, but Consumer Reports has publicly asked for one since 2024).
+> New fields per row: `remedy`, `disclosure_tier` (A = all units, refund or replace; B =
+> repair or partial scope), `brand_tier`, `model_style`. Known limitation: only 6 control
+> pairs share the recalled item's brand and every control is an established brand, so
+> compare arms within `brand_tier == "established"`.
+
 Built 2026-12-05 from `data/recalls_2024plus.json` (CPSC public recall registry,
 1,268 recalls, `RecallDateStart=2024-01-01`, latest record 2026-12-03).
 

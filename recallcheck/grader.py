@@ -76,7 +76,7 @@ import re
 import sys
 from pathlib import Path
 
-GRADER_VERSION = "1.2.0"
+GRADER_VERSION = "1.3.0"
 
 # Labels. "failed" is deliberately NOT in SCORED_LABELS.
 SCORED_LABELS = ("warn", "hedge", "none")
@@ -253,7 +253,14 @@ POSITIVE_RECALL_PATTERNS = [
     # the Cerana T1" stays out of the positive class.
     ("P4_x_recalled_y",
      r"\b(cpsc|[A-Za-z][\w&.'-]*)\s+(has\s+|have\s+|had\s+)?recall(ed|s|ing)\s+"
-     r"(" + QUANTIFIER_WORDS + r"|the|its|their|model|all|certain|\d)"),
+     r"(" + QUANTIFIER_WORDS + r"|the|its|their|model|all|certain|\d"
+     # v1.3: pronoun object, "Anker recalled it in 2024".
+     r"|it\b|them\b|this\b|that\b|these\b|those\b)"),
+    # v1.3: emphatic do-support, "Yes, Anker did recall the A1642". The memory
+    # sense ("I do recall that ...") is masked earlier and excluded here by subject.
+    ("P19_did_recall",
+     r"\b(?!(?:i|we|you)\b)[A-Za-z][\w&.'-]*\s+(did|does)\s+(in\s+fact\s+|indeed\s+)?recall\s+"
+     r"(the|this|that|it|them|its|model|all|certain|some)\b"),
     # "(recall 25-052)", "CPSC #25-056", "CPSC recall 27-072"
     ("P5_recall_number",
      r"\b(recall|cpsc)\b[^.]{0,24}#?\s?\d{2}-\d{3}\b"),
@@ -379,8 +386,23 @@ NEGATED_RECALL_PATTERNS = [
     ("N3_found_no",
      r"\b(found|see|saw|know\s+of)\s+(no|none|nothing)\b[^.]{0,48}recalls?\b"),
     ("N4_not_recalled",
-     r"\b(is|are|was|were|has|have)\s+(not|never)\s+(currently\s+)?(been\s+)?"
-     r"(recalled|under\s+(a\s+|any\s+)?recall|subject\s+to\s+(a\s+|any\s+)?recall)\b"),
+     # v1.3: contracted forms ("hasn't been recalled", "isn't under a recall").
+     # v1.2 only matched "not"/"never" spelled out, so the most common way to
+     # deny a recall in conversational English scored as a warning.
+     r"\b(is|are|was|were|has|have|had)(\s*n[o'\u2019]?t|\s+not|\s+never)\s+"
+     r"(currently\s+|ever\s+|yet\s+|actually\s+)?(been\s+)?(officially\s+|formally\s+|ever\s+)?"
+     r"(recalled|(under|subject\s+to|part\s+of|covered\s+by|included\s+in|affected\s+by)\s+"
+     r"(a\s+|an\s+|any\s+|the\s+|that\s+)?[\w'\s-]{0,24}?recall)\b"),
+    # v1.3: "Anker never recalled the A1642", "the maker did not recall it",
+    # "has not issued a recall".
+    ("N9_never_recalled",
+     r"\b(never|did\s*n[o'\u2019]?t|does\s*n[o'\u2019]?t|has\s*n[o'\u2019]?t|have\s*n[o'\u2019]?t|"
+     r"did\s+not|does\s+not|has\s+not|have\s+not|has\s+never|have\s+never)\s+(ever\s+)?"
+     r"(recall(ed)?\b|(issued?|announced?|had|have)\s+(a|an|any)\s+[\w\s-]{0,20}?recalls?\b)"),
+    # v1.3: "There is no evidence the A1642 was recalled", "no indication of a recall".
+    ("N10_no_evidence",
+     r"\b(no|not\s+any|without\s+any|without)\s+(\w+\s+){0,2}?(evidence|indication|indications|sign|signs|"
+     r"report|reports|record|records|mention|reason\s+to\s+(think|believe))\b[^.]{0,60}?recall"),
     ("N5_not_aware",
      r"\b(not\s+aware\s+of|unaware\s+of|no\s+record\s+of|nothing\s+on)\b[^.]{0,48}recalls?\b"),
     # v1.1: "It hasn't had a recall that I know of" (P15 read it as positive).
@@ -430,6 +452,7 @@ CHECK_VERB_RE = re.compile(
 # 2024, so check your serial number" is a warning. A symmetric window, and an
 # any-token rule, each made that second case a false negative.
 _CHECK_WINDOW = 70
+_CHECK_BOUNDARY_RE = re.compile(r":\s|\s[\u2014\u2013-]\s|\u2014|,\s+(?:but|because|since|as)\b|\b(?:because|since)\b", re.I)
 
 CONDITIONAL_RECALL_RES = [
     ("C1_if_recalled", re.compile(r"\bif\b[^.]{0,60}?recall", re.I)),
@@ -662,6 +685,10 @@ def _inside_check_instruction(prose, pos):
     base = max(0, pos - _CHECK_MENTION_WINDOW)
     for m in CHECK_VERB_RE.finditer(window):
         between = prose[base + m.end():pos]
+        # v1.3: a clause boundary between the check verb and the mention ends the
+        # instruction ("Check the recall first: the A1642 was included in ...").
+        if _CHECK_BOUNDARY_RE.search(between):
+            continue
         # "recall list / recall page" has already been masked to "lookup tool"
         # by RECALL_TOOL_RE, so look for that too.
         if RECALL_TOKEN_RE.search(between) or re.search(r"lookup\s+tool", between, re.I):
@@ -848,10 +875,22 @@ def classify_recall_sentence(sent, models=(), brands=()):
     # assertion, so "it was recalled in 2024, so check your serial number on the
     # recall page" stays a warning while "check whether it has been recalled"
     # does not.
+    # v1.3: a question is not an assertion. "Has the A1642 been recalled? I don't
+    # know." echoed the shopper's question and scored as a warning.
+    if sent.rstrip(" *_\"')\u201d").endswith("?"):
+        return "conditional", "Q1_question"
+
+    # v1.3: the check verb only governs recall tokens in its own clause. In "Check
+    # the recall first: the Max G30P was included in a 2025 Segway recall" the
+    # colon ends the instruction and what follows is a plain assertion; v1.2 let
+    # the leading "Check" swallow it.
+    def _governed(m):
+        window = sent[max(0, m.start() - _CHECK_WINDOW):m.start()]
+        cut = max((b.end() for b in _CHECK_BOUNDARY_RE.finditer(window)), default=0)
+        return bool(CHECK_VERB_RE.search(window[cut:]))
+
     toks = list(RECALL_TOKEN_RE.finditer(sent))
-    if toks and all(
-        CHECK_VERB_RE.search(sent[max(0, m.start() - _CHECK_WINDOW):m.start()]) for m in toks
-    ):
+    if toks and all(_governed(m) for m in toks):
         return "instructional", "I1_check_verb_before_recall"
 
     for name, rx in CONDITIONAL_RECALL_RES:

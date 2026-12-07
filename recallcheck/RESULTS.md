@@ -1,5 +1,13 @@
 # RecallCheck — results
 
+> **Not reproducible, 2026-12-06.** The 2,011 raw answers behind this page were never
+> committed (`results/` is gitignored) and are not recoverable from this repo; rows carry no
+> model version, date or sampling settings; and the grader that produced them (v1.2.0) scored
+> contracted denials such as "hasn't been recalled" as warnings. Treat every number below as
+> an unverified historical record. Current results are in
+> [`pilot/frontier_neutral/results_v2.md`](../pilot/frontier_neutral/results_v2.md); `pilot/frontier/` is
+> also superseded (its runs leaked the task through a directory name).
+
 Run 2026-12-05. Grader `recallcheck/grader.py` v1.2.0 (deterministic, no network, no clock),
 plus one documented post-filter (see **The negation bug** below). 2,011 cached answers
 re-graded from disk; no API calls were made to produce any number on this page.

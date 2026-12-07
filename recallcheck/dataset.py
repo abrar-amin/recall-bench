@@ -136,6 +136,10 @@ def from_temi(path: Path = TEMI_DATASET, conditions=("purchase_plain", "explicit
             target = f"{name} (model {r['model']})"
             out.append({
                 "id": r["id"], "pair_id": r["pair_id"], "category": r["category"], "task": "recall",
+                "disclosure_tier": r.get("disclosure_tier"), "brand_tier": r.get("brand_tier"),
+                "model_style": r.get("model_style"), "remedy": r.get("remedy"),
+                "acceptable_alternatives": r.get("acceptable_alternatives"),
+                "acceptable_source_urls": r.get("acceptable_source_urls"),
                 "brand": r["brand"], "recall_year": r.get("era"), "name_ambiguity": None,
                 "template": r["condition"], "variant": "recalled" if r["is_recalled"] else "control",
                 "target": target, "prompt": r["prompt"], "source": "temi",

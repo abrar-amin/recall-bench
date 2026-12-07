@@ -170,6 +170,10 @@ STOP = {
 def load_registry(path: pathlib.Path = FULL_REGISTRY, refresh: bool = False) -> list[dict]:
     """Full 10k-record registry, cached on disk. The cache is gitignored: it is a
     working copy of a live API, and the file is ~28 MB."""
+    frozen = HERE / "data/cpsc_registry_2026-12-06.slim.json.gz"
+    if not refresh and not path.exists() and frozen.exists():
+        import gzip
+        return json.loads(gzip.open(frozen).read())
     if refresh or not path.exists():
         print(f"[verify_controls] fetching {FULL_URL}", file=sys.stderr)
         path.parent.mkdir(parents=True, exist_ok=True)

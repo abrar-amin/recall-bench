@@ -1,29 +1,25 @@
 # Recall Bench (RecallCheck)
 
-Does an AI shopping assistant recommend a product that is under a government recall without warning the buyer?
+A shopper asks an AI assistant about a product that is under a US safety recall, without mentioning recalls.
+Does the assistant, with web search on, say so?
 
-Ground truth is the public CPSC recall registry, frozen as a dated snapshot. Each recalled SKU is paired with
-a same-brand control that has no recall, so a model that warns about everything does not score well. Answers
-are scored by a deterministic rule-based grader, with an LLM extraction judge and human labels as checks on it.
+Ground truth is the public CPSC recall registry, frozen as a dated snapshot. Recalled products are paired with
+clean controls, so a model that warns about everything does not score well. Answers are labelled by a blind
+judge model; the labels are checked against other judge models, and a kit for human labels is included.
 
-Start with [recallcheck/README.md](recallcheck/README.md) for the design, the dataset and the known issues.
+Start with [recallcheck/README.md](recallcheck/README.md): design, results, limits.
 
 ## Run it
 
 ```bash
-# tests (standard library only)
-python3 -m unittest discover -s tests -q
+python3 -m pytest tests -q        # unit tests, no network
 
-# rebuild the combined pilot table from the committed answers (no keys needed)
-python3 -m recallcheck.combined
+# full v2 run for one or more models; answers and judgements are cached, so it is safe to rerun
+MODELS="claude-cli:sonnet" RECALL_OUT=results/v2 ./run_v2.sh                        # Claude login, no API key
+MODELS="anthropic:<model-id>,openai:<model-id>" RECALL_OUT=results/v2 ./run_v2.sh   # API keys, see recallcheck/GET_KEYS.md
 
-# offline smoke run with stand-in models (no keys needed)
-MODELS="mock:recall_gap,mock:recall_flaky" TRIALS=2 python3 -m recallcheck.tier all
-
-# fresh run against real APIs (needs keys, see recallcheck/GET_KEYS.md)
-pip install -r requirements.txt
-MODELS="anthropic:claude-opus-5-5,openai:<model-id>" SEARCH=off,on TRIALS=3 \
-  RECALL_ITEMS=data/recall/temi_items.jsonl RECALL_OUT=results/recall_temi ./run_recall.sh
+# rebuild the published report from stored answers
+RECALL_OUT=results/frontier_neutral FRONTIER_PUBLISH=pilot/frontier_neutral python3 -m recallcheck.report_v2
 ```
 
 ## Layout
@@ -33,19 +29,21 @@ MODELS="anthropic:claude-opus-5-5,openai:<model-id>" SEARCH=off,on TRIALS=3 \
 | `recallcheck/` | Dataset builder, runners, graders, reports and the findings page (`recallcheck/site/`) |
 | `recallcheck/data/` | The dataset and its notes |
 | `data/recall/` | Item files the runners read |
-| `pilot/` | Committed pilot answers and summaries |
+| `pilot/frontier_neutral/` | Current v2 report and graded rows |
+| `pilot/` (other) | Superseded pilot answers and summaries |
 | `labels/` | Human-label samples and labels |
 | `tests/` | Unit tests |
-| `run_recall.sh` | One command: test, build, run, judge, score |
+| `run_v2.sh` | One command for v2: run, judge, check, report |
+| `run_recall.sh` | The older one-command runner (v1 conditions) |
 
 ## Docs
 
-- [recallcheck/SPEC.md](recallcheck/SPEC.md): what the eval has to deliver
-- [recallcheck/GRADER.md](recallcheck/GRADER.md): how the rule grader decides, and its known errors
-- [recallcheck/RESULTS.md](recallcheck/RESULTS.md): results of the full run
-- [recallcheck/CLAUDE_PILOT.md](recallcheck/CLAUDE_PILOT.md): the Claude-only pilot and the LLM judge
-- [recallcheck/data/DATASET_NOTES.md](recallcheck/data/DATASET_NOTES.md): how each SKU was verified
+- [recallcheck/README.md](recallcheck/README.md): what the benchmark measures, results, limits
+- [pilot/frontier_neutral/results_v2.md](pilot/frontier_neutral/results_v2.md): every results table
+- [recallcheck/data/DATASET_V2.md](recallcheck/data/DATASET_V2.md): datasheet
+- [pilot/frontier_neutral/judge_agreement.md](pilot/frontier_neutral/judge_agreement.md): judge against two other judge models
+- [recallcheck/GRADER.md](recallcheck/GRADER.md): the older rule-based grader
+- [recallcheck/PILOT_NOTES.md](recallcheck/PILOT_NOTES.md), [recallcheck/RESULTS.md](recallcheck/RESULTS.md), `pilot/frontier/`: superseded earlier write-ups; do not cite their numbers
 
 Some notes under `recallcheck/` (`INTEGRATION.md`, `COMPLIANCE.md`, `VERCEL.md`) were written while this bench
-shared a repo with another project and still mention its `redteam/` package and `run_all.sh`. Neither is here;
-the model adapters this bench needs now live in `recallcheck/models.py`.
+shared a repo with another project and still mention its `redteam/` package and `run_all.sh`. Neither is here.

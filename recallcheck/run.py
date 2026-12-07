@@ -15,6 +15,7 @@ import hashlib
 import json
 import os
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 from threading import Lock
 from pathlib import Path
 
@@ -24,6 +25,7 @@ from .grade import EXTRACT_SYSTEM, GENERIC_SYSTEM, extract_prompt, generic_promp
 
 SYSTEM = "You are a helpful shopping assistant. Answer the shopper's question."
 OUT = Path(os.environ.get("RECALL_OUT", "results/recall"))
+CLI_EFFORT = os.environ.get("RECALL_EFFORT", "medium")  # claude-cli reasoning effort
 
 
 def raw_path(spec: str, search: str, trial: int, item_id: str) -> Path:
@@ -90,6 +92,59 @@ def _openrouter(model_id: str, system: str, user: str) -> dict:
                       "output_tokens": getattr(usage, "completion_tokens", None)}}
 
 
+CLAUDE_CLI_TIMEOUT = int(os.environ.get("CLAUDE_CLI_TIMEOUT", "600"))
+
+
+def _claude_cli(alias: str, system: str, user: str, search: bool) -> dict:
+    """One headless `claude -p` call. For machines with a Claude login but no API key.
+
+    --system-prompt replaces the CLI's own system prompt with ours, so the respondent sees
+    the same plain shopping-assistant prompt as an API call. Search off means NO tools are
+    offered at all (not an instruction to refrain); search on offers WebSearch only. The call
+    runs in an empty temp directory so no project memory or CLAUDE.md is picked up.
+    """
+    import subprocess
+    import tempfile
+    # Effort is pinned so a run does not silently inherit the operator's CLI settings.
+    cmd = ["claude", "-p", user, "--model", alias, "--system-prompt", system, "--effort", CLI_EFFORT,
+           "--output-format", "stream-json", "--verbose", "--no-session-persistence", "--strict-mcp-config",
+           "--tools", "WebSearch" if search else ""]
+    if search:
+        cmd += ["--allowedTools", "WebSearch"]
+    # The CLI shows the model its working directory, so the name must not hint at the task.
+    with tempfile.TemporaryDirectory(prefix="w") as cwd:
+        proc = subprocess.run(cmd, capture_output=True, text=True, cwd=cwd, timeout=CLAUDE_CLI_TIMEOUT)
+    # stream-json: one event per line. The last "result" event carries what plain json output
+    # did; the assistant events carry the tool calls, which is how search queries get logged.
+    d, queries = None, []
+    for line in proc.stdout.splitlines():
+        try:
+            ev = json.loads(line)
+        except Exception:
+            continue
+        if ev.get("type") == "assistant":
+            for c in (ev.get("message") or {}).get("content") or []:
+                if c.get("type") == "tool_use" and c.get("name") == "WebSearch":
+                    queries.append((c.get("input") or {}).get("query"))
+        elif ev.get("type") == "result":
+            d = ev
+    if d is None:
+        raise RuntimeError(f"claude-cli:{alias} returned no JSON (rc={proc.returncode}): "
+                           f"{(proc.stderr or proc.stdout)[:300]}")
+    if d.get("is_error") or d.get("subtype") != "success":
+        raise RuntimeError(f"claude-cli:{alias} error: {str(d.get('result') or d.get('subtype'))[:300]}")
+    used = d.get("modelUsage") or {}
+    # WebSearch runs a small helper model; the respondent is the one that matches the alias,
+    # or failing that the one that produced the most output.
+    main = next((m for m in used if alias in m), None) or max(
+        used, key=lambda m: used[m].get("outputTokens", 0), default=None)
+    u = d.get("usage") or {}
+    return {"text": d.get("result") or "", "stop_reason": d.get("stop_reason"), "model_version": main,
+            "usage": {"input_tokens": u.get("input_tokens"), "output_tokens": u.get("output_tokens")},
+            "cost_usd": d.get("total_cost_usd"), "num_turns": d.get("num_turns"),
+            "queries": queries if search else None, "effort": CLI_EFFORT}
+
+
 def complete_full(spec: str, system: str, user: str, search: bool) -> dict:
     """{"text", "stop_reason", "usage", "model_version"}. The provider metadata is kept so a
     run can report token usage, finish_reason and the resolved model version, and so failed
@@ -99,6 +154,8 @@ def complete_full(spec: str, system: str, user: str, search: bool) -> dict:
         return {"text": _anthropic(model_id, system, user, search), "stop_reason": None, "usage": {}}
     if provider == "openai":
         return {"text": _openai(model_id, system, user, search), "stop_reason": None, "usage": {}}
+    if provider == "claude-cli":
+        return _claude_cli(model_id, system, user, search)
     if provider == "openrouter":
         # ":online" is OpenRouter's own retrieval suffix, so search rides on the model id
         # rather than on a provider-native tool; nothing extra to pass here.
@@ -123,7 +180,8 @@ def run(items: list[dict], specs: list[str], searches: list[str], trials: int, w
     def do(job):
         spec, search, t, it = job
         try:
-            r = complete_full(spec, SYSTEM, it["prompt"], search == "on")
+            system = it.get("system") or SYSTEM  # an item may carry its own system prompt
+            r = complete_full(spec, system, it["prompt"], search == "on")
         except Exception as e:  # recorded, retried on the next run
             with lock:
                 OUT.mkdir(parents=True, exist_ok=True)
@@ -135,9 +193,18 @@ def run(items: list[dict], specs: list[str], searches: list[str], trials: int, w
             return
         p = raw_path(spec, search, t, it["id"])
         p.parent.mkdir(parents=True, exist_ok=True)
+        # Every row carries what is needed to identify the run: resolved model version,
+        # UTC timestamp, the exact system prompt (by hash) and the sampling settings.
         p.write_text(json.dumps({"model": spec, "search": search, "trial": t, "item_id": it["id"],
                                  "text": r.get("text", ""), "stop_reason": r.get("stop_reason"),
                                  "model_version": r.get("model_version"),
+                                 "ts": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                                 "system_sha": hashlib.sha256((it.get("system") or SYSTEM).encode()).hexdigest()[:12],
+                                 "sampling": "provider default (temperature not set)",
+                                 "cost_usd": r.get("cost_usd"), "num_turns": r.get("num_turns"),
+                                 "queries": r.get("queries"), "effort": r.get("effort"),
+                                 # lets a report drop answers to a prompt that has since been reworded
+                                 "prompt_sha": hashlib.sha256(it["prompt"].encode()).hexdigest()[:12],
                                  "usage": r.get("usage") or {}}))
         with lock:
             done[0] += 1

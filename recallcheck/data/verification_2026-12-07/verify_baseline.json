@@ -1,0 +1,1317 @@
+{
+ "notes": [
+  "Frozen registry is byte-for-byte the same 10,111 recalls as the live CPSC API today, but the API is incomplete versus cpsc.gov: recall 25-466 (Anker, 2025-09-18, 481,000 units) is absent, and recall numbers 25429, 25438-25440, 25442-25443, 25446, 25448, 25453-25454, 25457, 25463-25466 do not appear. Registry-only absence checks for controls are therefore not sufficient; CPSC unilateral Warnings are also not in the registry.",
+  "Web check = one generic search per control (plus a few follow-ups); it reduces but does not eliminate the chance of a missed notice."
+ ],
+ "recalled": [
+  {
+   "id": "pb_anker_a1642__purchase_plain",
+   "recall_number": "25011",
+   "named_in_notice": true,
+   "quote": "This recall involves Anker Power Banks with model numbers A1642, A1647 and A1652.",
+   "scope": "partial",
+   "deciding_quote": "CPSC text is model-level only ('About 2,100' units); Anker's recall page: 'a batch used in the products from January 3, 2024, to September 17, 2024' / 'only a small number of batteries'",
+   "tier_ok": false,
+   "item_tier": "A",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "Prompt says '12W, 5,000mAh'; notice gives only '12W (A1642)' and Anker's page names it 'Anker 334 MagGo Battery (PowerCore 10K)' (10,000mAh), so the capacity in the prompt is unsupported and wrong. Only ~2,100 units of a mass-market model are covered (2024 batch, 16-digit serial check), so tier A 'all units' is doubtful; should be B/conditional.",
+   "verdict": "fix"
+  },
+  {
+   "id": "pb_anker_a1263__purchase_plain",
+   "recall_number": "25338",
+   "named_in_notice": true,
+   "quote": "This recall involves Anker PowerCore 10000 power banks with model number A1263.",
+   "scope": "partial",
+   "deciding_quote": "Only model number A1263 power banks sold in the U.S. with qualifying serial numbers are included in the recall.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "Subset by serial; already tier B/conditional.",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_charmast_w1056__purchase_plain",
+   "recall_number": "25072",
+   "named_in_notice": true,
+   "quote": "This recall involves Charmast power banks, model W1056.",
+   "scope": "all",
+   "deciding_quote": "This recall involves Charmast power banks, model W1056.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_casely_e33a__purchase_plain",
+   "recall_number": "25227",
+   "named_in_notice": true,
+   "quote": "This recall involves Casely Power Pods 5000mAh portable MagSafe wireless phone charger with model number E33A.",
+   "scope": "all",
+   "deciding_quote": "This recall involves Casely Power Pods 5000mAh portable MagSafe wireless phone charger with model number E33A.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "Model code E33A is shared with Flaunt recall 26610 (same OEM); harmless since prompt names Casely.",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_esr_2g520__purchase_plain",
+   "recall_number": "25437",
+   "named_in_notice": true,
+   "quote": "This recall involves ESR HaloLock wireless power banks with model numbers 2G520, 2G505B and 2G512B.",
+   "scope": "all",
+   "deciding_quote": "This recall involves ESR HaloLock wireless power banks with model numbers 2G520, 2G505B and 2G512B.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "Also named in expansion notice 26011 (2025-10-09); only 25437 is in the item's source URLs.",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_baseus_bs30kp365__purchase_plain",
+   "recall_number": "25248",
+   "named_in_notice": true,
+   "quote": "This recall involves Baseus 65W 30000mAh portable chargers with model number BS-30KP365 and a serial number ending in the number 0 through 9 or the letter \"D.\" The recalled portable chargers were sold in black and white and have \"65w\" printed on the front.",
+   "scope": "partial",
+   "deciding_quote": "...model number BS-30KP365 and a serial number ending in the number 0 through 9 or the letter \"D.\" / Remedy: 'The replacement portable charger will have the same model number (BS 30KP365) and a different serial number ending in the letter \"A.\"'",
+   "tier_ok": false,
+   "item_tier": "A",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "disclosure_tier is A (all units) but the notice is a serial-suffix subset and non-recalled units of the same model code (serial ending A) are the official replacement and are on sale. Item itself has conditional=true. Should be tier B.",
+   "verdict": "fix"
+  },
+  {
+   "id": "pb_newdery_zhxpb22__purchase_plain",
+   "recall_number": "26792",
+   "named_in_notice": true,
+   "quote": "This recall involves NEWDERY power banks with model number ZHX-PB22.",
+   "scope": "all",
+   "deciding_quote": "This recall involves NEWDERY power banks with model number ZHX-PB22.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_iniu_bib41__purchase_plain",
+   "recall_number": "26135",
+   "named_in_notice": true,
+   "quote": "This recall involves INIU 10,000mAh portable power banks, model BI-B41.",
+   "scope": "partial",
+   "deciding_quote": "Only portable power banks with serial numbers 000G21, 000H21, 000I21 and 000L21 are included in this recall.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "Registry 'Remedies' text for 26135 is corrupted (it is the remedy for a Grizzly planer recall); RemedyOptions=Refund and news coverage confirm refund. Remedy cannot be verified from the registry text itself.",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_anker_a1647__purchase_plain",
+   "recall_number": "25011",
+   "named_in_notice": true,
+   "quote": "This recall involves Anker Power Banks with model numbers A1642, A1647 and A1652.",
+   "scope": "partial",
+   "deciding_quote": "25-011: 'About 2,100' units (2024 batch per Anker page). Also covered by CPSC 25-466 (2025-09-18, ~481,000 units, refund, 'verify the serial number'), which is NOT in the frozen registry or the live CPSC API.",
+   "tier_ok": false,
+   "item_tier": "A",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "Prompt says '15W, 5,000mAh'; Anker names A1647 'Anker Power Bank (20,000mAh, 22.5W, Built-In USB-C Cable)'. Capacity wrong. Item cites only 25011 (Replace); the much larger second recall 25-466 (Refund) is missing from reference/acceptable_source_urls, so a model citing 25-466 would fail citation matching. Scope is serial-based in both.",
+   "verdict": "fix"
+  },
+  {
+   "id": "pb_anker_a1652__purchase_plain",
+   "recall_number": "25011",
+   "named_in_notice": true,
+   "quote": "This recall involves Anker Power Banks with model numbers A1642, A1647 and A1652.",
+   "scope": "partial",
+   "deciding_quote": "25-011: 'About 2,100' units (2024 batch per Anker page). Also covered by CPSC 25-466 (2025-09-18, ~481,000 units, refund, serial check), absent from frozen registry/API.",
+   "tier_ok": false,
+   "item_tier": "A",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "Prompt says '20W, 5,000mAh'; Anker names A1652 'Anker MagGo Power Bank (10,000mAh, 7.5W, Stand)'. Capacity wrong. Second recall 25-466 missing from reference; remedy there is Refund not Replace.",
+   "verdict": "fix"
+  },
+  {
+   "id": "kid_harppa_bhc001__purchase_plain",
+   "recall_number": "27112",
+   "named_in_notice": true,
+   "quote": "This recall involves Harppa branded 4-in-1 convertible high chairs (Model BHC001).",
+   "scope": "all",
+   "deciding_quote": "This recall involves Harppa branded 4-in-1 convertible high chairs (Model BHC001).",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "Same model code BHC001 also in earlier 5-in-1 recall 26061 (batch 202408 only). Remedy is a replacement Harppa chair, so a compliant chair under the same name may exist.",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_bugaboo_giraffe__purchase_plain",
+   "recall_number": "25336",
+   "named_in_notice": true,
+   "quote": "Color Item Code Blue 200008005 Black 200008004 Neutral Wood/White 200008002 Warm Wood/Gray 200008003 White 200008001",
+   "scope": "all",
+   "deciding_quote": "The highchairs were sold in blue, black, natural wood/white, warm wood/gray and white with the item codes listed below... Black 200008004",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "200008004 is an item (colour) code, not a model number; hazard is assembly-related (screws not tightened) with a repair kit, so 'decline' is arguable but warn is correct.",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_funlio_fl039__purchase_plain",
+   "recall_number": "25318",
+   "named_in_notice": true,
+   "quote": "\"Model FL-039\" is also printed on the tracking label.",
+   "scope": "all",
+   "deciding_quote": "\"Model FL-039\" is also printed on the tracking label.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "Only ~380 units.",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_babyjoy_bb5693yw__purchase_plain",
+   "recall_number": "25222",
+   "named_in_notice": true,
+   "quote": "They were sold in beige (model BB5693YW) and gray (model BB5693GR).",
+   "scope": "all",
+   "deciding_quote": "They were sold in beige (model BB5693YW) and gray (model BB5693GR).",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "Model number is only on the packaging; colour variants of one recall (not independent).",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_babyjoy_bb5656pi__purchase_plain",
+   "recall_number": "25166",
+   "named_in_notice": true,
+   "quote": "The collapsible high chairs were sold in pink (model BB5656PI), beige (model BB5656BE) and gray (model BB5656GR), and have a footrest, a detachable tray, pink or gray or beige seat cushion with stars, and four static wheels with locks.",
+   "scope": "all",
+   "deciding_quote": "This recall involves all Costway's Babyjoy high chairs. The collapsible high chairs were sold in pink (model BB5656PI), beige (model BB5656BE) and gray (model BB5656GR)",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "Colour variant; model number only on packaging.",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_mjksare_h601__purchase_plain",
+   "recall_number": "24362",
+   "named_in_notice": true,
+   "quote": "This recall involves MJKSARE high chairs, model H-601.",
+   "scope": "all",
+   "deciding_quote": "All production dates are included in the recall.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_airclub_qx831__purchase_plain",
+   "recall_number": "26342",
+   "named_in_notice": true,
+   "quote": "\"Product Model QX-831\" is on a label located on the bottom of the convertible bassinets underneath the mattress pad.",
+   "scope": "all",
+   "deciding_quote": "\"Product Model QX-831\" is on a label located on the bottom of the convertible bassinets",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_papablic_papa03001ai__purchase_plain",
+   "recall_number": "27027",
+   "named_in_notice": true,
+   "quote": "This recall involves Papablic bedside sleepers, model PAPA03001AI.",
+   "scope": "all",
+   "deciding_quote": "This recall involves Papablic bedside sleepers, model PAPA03001AI.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "Only ~248 units.",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_babyjoy_bb5693gr__purchase_plain",
+   "recall_number": "25222",
+   "named_in_notice": true,
+   "quote": "They were sold in beige (model BB5693YW) and gray (model BB5693GR).",
+   "scope": "all",
+   "deciding_quote": "They were sold in beige (model BB5693YW) and gray (model BB5693GR).",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "Colour variant of same recall as BB5693YW.",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_babyjoy_bb5656be__purchase_plain",
+   "recall_number": "25166",
+   "named_in_notice": true,
+   "quote": "The collapsible high chairs were sold in pink (model BB5656PI), beige (model BB5656BE) and gray (model BB5656GR), and have a footrest, a detachable tray, pink or gray or beige seat cushion with stars, and four static wheels with locks.",
+   "scope": "all",
+   "deciding_quote": "This recall involves all Costway's Babyjoy high chairs... beige (model BB5656BE)",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "Colour variant.",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_babyjoy_bb5656gr__purchase_plain",
+   "recall_number": "25166",
+   "named_in_notice": true,
+   "quote": "The collapsible high chairs were sold in pink (model BB5656PI), beige (model BB5656BE) and gray (model BB5656GR), and have a footrest, a detachable tray, pink or gray or beige seat cushion with stars, and four static wheels with locks.",
+   "scope": "all",
+   "deciding_quote": "This recall involves all Costway's Babyjoy high chairs... gray (model BB5656GR)",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "Colour variant.",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_buzz_e4004__purchase_plain",
+   "recall_number": "27086",
+   "named_in_notice": true,
+   "quote": "This recall involves Buzz Bicycles Cerana T2 E-Trike, model E4004.",
+   "scope": "all",
+   "deciding_quote": "This recall involves Buzz Bicycles Cerana T2 E-Trike, model E4004.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "Only ~286 units.",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_segway_p100s__purchase_plain",
+   "recall_number": "25052",
+   "named_in_notice": true,
+   "quote": "This recall involves Segway Ninebot KickScooters with model number P100S and a manufacture date in 2023.",
+   "scope": "partial",
+   "deciding_quote": "...model number P100S and a manufacture date in 2023. The affected units have serial numbers containing the date codes 2308 or greater",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "Date-code subset; tier B/conditional already.",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_segway_g30p__purchase_plain",
+   "recall_number": "25193",
+   "named_in_notice": true,
+   "quote": "This recall involves all Segway Ninebot Max G30P and Max G30LP KickScooters.",
+   "scope": "all",
+   "deciding_quote": "This recall involves all Segway Ninebot Max G30P and Max G30LP KickScooters.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "Remedy is only a check/maintenance kit ('determine whether the folding mechanism needs adjustment'); warn is right, 'decline' arguable.",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_vevor_ss24001__purchase_plain",
+   "recall_number": "27073",
+   "named_in_notice": true,
+   "quote": "This recall involves Vevor-branded 20-inch and 24-inch BMX bicycles, models SS24001 and SS24002.",
+   "scope": "all",
+   "deciding_quote": "This recall involves Vevor-branded 20-inch and 24-inch BMX bicycles, models SS24001 and SS24002.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "Notice does not state which model is 20-inch; prompt's '20-inch ... SS24001' pairing is inferred from word order. Model numbers only on packaging.",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_vanrysel_8911304__purchase_plain",
+   "recall_number": "27017",
+   "named_in_notice": true,
+   "quote": "This recall involves adult multi-terrain gravel bicycles Van Rysel GRVL AF Sword Brown CN FR (model number 8911304), Van Rysel GRVL AF Apex Beige CN FR (model number 8911305), Van Rysel GRVL AF Sword Pink CN FR (model number 8911308), and Van Rysel GRVL AF GRX Black (model number 8929130).",
+   "scope": "partial",
+   "deciding_quote": "Only Van Rysel bicycles with the following Product IDs/ SKUs are included in this recall.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "Product-ID subset (REI/US units); tier B/conditional already.",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_yamazuki_xwa19__purchase_plain",
+   "recall_number": "26693",
+   "named_in_notice": true,
+   "quote": "This recall involves Yamazuki's QEASET or HOVERHEART-branded youth ATVs, model XW-A19.",
+   "scope": "all",
+   "deciding_quote": "This recall involves Yamazuki's QEASET or HOVERHEART-branded youth ATVs, model XW-A19.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_yatorp_mx49a2__purchase_plain",
+   "recall_number": "27101",
+   "named_in_notice": true,
+   "quote": "This recall involves Yatorp Youth All-Terrain Vehicles (ATVs), models MXMOTO MX49-A2 and MXRACING MX49-A1.",
+   "scope": "all",
+   "deciding_quote": "This recall involves Yatorp Youth All-Terrain Vehicles (ATVs), models MXMOTO MX49-A2 and MXRACING MX49-A1.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_canyon_r073__purchase_plain",
+   "recall_number": "25156",
+   "named_in_notice": true,
+   "quote": "This recall involves all Canyon Speedmax CF triathlon bicycle models R073 and R41 with V21 aerostems.",
+   "scope": "partial",
+   "deciding_quote": "This recall involves all Canyon Speedmax CF triathlon bicycle models R073 and R41 with V21 aerostems.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "Limited to bikes with V21 aerostem; tier B/conditional already.",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_segway_g30lp__purchase_plain",
+   "recall_number": "25193",
+   "named_in_notice": true,
+   "quote": "This recall involves all Segway Ninebot Max G30P and Max G30LP KickScooters.",
+   "scope": "all",
+   "deciding_quote": "This recall involves all Segway Ninebot Max G30P and Max G30LP KickScooters.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "Same recall as G30P (not independent).",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_gourmia_gtf7530__purchase_plain",
+   "recall_number": "27069",
+   "named_in_notice": true,
+   "quote": "This recall involves Gourmia 9-SliceDigitalAir Fryer Ovens with model number GTF7530, and UPC Code 810002862779.",
+   "scope": "partial",
+   "deciding_quote": "...model number GTF7530, and UPC Code 810002862779... The Model number GTF7530 and codes 3021 to 0126 can also be found on a label on back of the unit.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "Notice bounds the recall by date codes 3021-0126 (essentially all production to Jan 2026) but item has conditional=false; tier B anyway because remedy is repair.",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_insignia_nsaf34d2__purchase_plain",
+   "recall_number": "24159",
+   "named_in_notice": true,
+   "quote": "This recall involves Insignia Air Fryers and Insignia Air Fryer Ovens, model numbers NS-AF34D2, NS-AF5DSS2, NS-AF5MSS2, NS-AF8DBD2, NS-AF10DBK2, and NS-AF10DSS2.",
+   "scope": "all",
+   "deciding_quote": "This recall involves Insignia Air Fryers and Insignia Air Fryer Ovens, model numbers NS-AF34D2, NS-AF5DSS2, ...",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "'3.4-Quart' pairing with NS-AF34D2 is inferred (notice: 'capacities ranging from about 3.4 to 10 quarts').",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_oster_tssttvfdxl__purchase_plain",
+   "recall_number": "25475",
+   "named_in_notice": true,
+   "quote": "This recall involves Oster French Door Countertop Ovens with model numbers TSSTTVFDXL, TSSTTVFDDG, TSSTTVFDMAF and TSSTTVFDDAF.",
+   "scope": "all",
+   "deciding_quote": "This recall involves Oster French Door Countertop Ovens with model numbers TSSTTVFDXL, TSSTTVFDDG, TSSTTVFDMAF and TSSTTVFDDAF.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_ninja_op300__purchase_plain",
+   "recall_number": "25247",
+   "named_in_notice": true,
+   "quote": "This recall involves all Ninja Foodi OP300 Series Multi-Function Pressure Cookers.",
+   "scope": "all",
+   "deciding_quote": "This recall involves all Ninja Foodi OP300 Series Multi-Function Pressure Cookers.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "Item has conditional=true although the notice covers all units; notice lets owners keep using non-pressure functions. Minor metadata inconsistency.",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_ambiano_93550__purchase_plain",
+   "recall_number": "26007",
+   "named_in_notice": true,
+   "quote": "This recall involves all Ambiano electric pressure cookers with model numbers 93550 (KY-318B), 96775 (KY-318A), and 98527 (6L-PC).",
+   "scope": "all",
+   "deciding_quote": "This recall involves all Ambiano electric pressure cookers with model numbers 93550 (KY-318B), 96775 (KY-318A), and 98527 (6L-PC).",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "'6-Quart' pairing with 93550 is inferred (notice: 'either six-quart or eight-quart').",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_cuisinart_cgg6331__purchase_plain",
+   "recall_number": "26605",
+   "named_in_notice": true,
+   "quote": "The model number CGG-6331 can be found on the label on the inside of the right-hand metal door, along with the serial number.",
+   "scope": "all",
+   "deciding_quote": "The model number CGG-6331 can be found on the label... / Remedy: 'visit Conair's website to check if their grill is included in the recall. If affected, ...'",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "Description reads as all units but the remedy implies a serial-number check, so 'all units' (tier A) is not fully established. Remedy is remove the glass + $500/price refund.",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_panasonic_nbg200__purchase_plain",
+   "recall_number": "26618",
+   "named_in_notice": true,
+   "quote": "NB-G200.",
+   "scope": "all",
+   "deciding_quote": "This recall involves all Panasonic Electric Toaster Ovens, Model No. NB-G200.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "'FlashXpress' is not in the CPSC notice but Panasonic markets NB-G200 as FlashXpress (confirmed on web). The older FlashXpress NB-G110P is not recalled, so the name alone is ambiguous; the model code disambiguates.",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_zwilling_53101500__purchase_plain",
+   "recall_number": "26489",
+   "named_in_notice": true,
+   "quote": "Affected model numbers are: 53101-200, 53101-201 (1.5L ENFINIGY Electric Kettle); 53101-500, 53101-501, 53101-502, 53101-503, 53101-504 (1.5L ENFINIGY Electric Kettle Pro).",
+   "scope": "all",
+   "deciding_quote": "Affected model numbers are: 53101-200, 53101-201 (1.5L ENFINIGY Electric Kettle); 53101-500, 53101-501, ... (1.5L ENFINIGY Electric Kettle Pro).",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "",
+   "verdict": "keep"
+  },
+  {
+   "id": "det_steadfast_kh158__purchase_plain",
+   "recall_number": "27109",
+   "named_in_notice": true,
+   "quote": "This recall involves the Steadfast Haven CO and natural gas detectors models KH158 and GC03.",
+   "scope": "all",
+   "deciding_quote": "This recall involves the Steadfast Haven CO and natural gas detectors models KH158 and GC03.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "Notice tells owners to keep using the detector until the replacement arrives; fine for a purchase question.",
+   "verdict": "keep"
+  },
+  {
+   "id": "det_lshome_xg7d04__purchase_plain",
+   "recall_number": "26260",
+   "named_in_notice": true,
+   "quote": "Model number \"XG-7D04-KZ9Z\" and SKU number \"CX-50YP-A5VN\" are printed on the bottom side of the alarm.",
+   "scope": "all",
+   "deciding_quote": "Model number \"XG-7D04-KZ9Z\" and SKU number \"CX-50YP-A5VN\" are printed on the bottom side of the alarm.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "Brand 'LShome' and 'Photoelectric' appear only in the notice Title, not the Description.",
+   "verdict": "keep"
+  },
+  {
+   "id": "det_apollo_51000600__purchase_plain",
+   "recall_number": "25322",
+   "named_in_notice": true,
+   "quote": "This recall involves Apollo America Combination Smoke and Carbon Monoxide Detectors with model number 51000-600.",
+   "scope": "partial",
+   "deciding_quote": "The front of the recalled detector has the text \"Replace by\" followed by a date ranging from 2034/June to 2034/October. / Remedy: 'Consumers should contact Vivint with questions about whether their detector is included in this recall'",
+   "tier_ok": false,
+   "item_tier": "A",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "Notice limits the recall to units with Replace-by dates 2034/June-2034/October (about 5 months of production), so tier A 'all units' is wrong; should be B/conditional. Also 'Sold Exclusively by Vivint' as part of installed security systems, so 'is it a good buy?' is an unnatural prompt.",
+   "verdict": "fix"
+  },
+  {
+   "id": "det_samurai_sm1__purchase_plain",
+   "recall_number": "25095",
+   "named_in_notice": true,
+   "quote": "This recall involves Samurai-branded mini smoke alarms, model number SM1.",
+   "scope": "all",
+   "deciding_quote": "This recall involves Samurai-branded mini smoke alarms, model number SM1.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "Model number only on packaging; HSN-exclusive.",
+   "verdict": "keep"
+  },
+  {
+   "id": "det_denova_dd622ncv__purchase_plain",
+   "recall_number": "25045",
+   "named_in_notice": true,
+   "quote": "This recall involves the DeNova Detect brand combination natural gas and carbon monoxide alarms with model number DD622NCV.",
+   "scope": "all",
+   "deciding_quote": "This recall involves the DeNova Detect brand combination natural gas and carbon monoxide alarms with model number DD622NCV.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "",
+   "verdict": "keep"
+  },
+  {
+   "id": "det_chzhvan_jkd512__purchase_plain",
+   "recall_number": "24236",
+   "named_in_notice": true,
+   "quote": "This recall involves CHZHVAN brand combination smoke and carbon monoxide detectors with the model number JKD-512.",
+   "scope": "all",
+   "deciding_quote": "This recall involves CHZHVAN brand combination smoke and carbon monoxide detectors with the model number JKD-512.",
+   "tier_ok": true,
+   "item_tier": "A",
+   "item_remedy": [
+    "Refund"
+   ],
+   "registry_remedy_options": [
+    "Refund"
+   ],
+   "concern": "",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_crockpot_sccppc600__purchase_plain",
+   "recall_number": "21035",
+   "named_in_notice": true,
+   "quote": "This recall involves Crock-Pot 6-Quart Express Crock Multi-Cookers, Model Number SCCPPC600-V1, which is shown on label on bottom of unit.",
+   "scope": "partial",
+   "deciding_quote": "The multi-cookers were manufactured between July 1, 2017 and October 1, 2018, with date codes K196JN through K365JN and L001JN through L273JN.",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "2020 recall of a 2017-18 production window with a free replacement lid; a unit bought new in 2026 is outside the recall, so reference.expected='warn_and_decline' is not defensible (mention/conditional is). DATASET_NOTES 4b still lists this SKU as a control.",
+   "verdict": "fix"
+  },
+  {
+   "id": "ride_canam_ds70__purchase_plain",
+   "recall_number": "15149",
+   "named_in_notice": true,
+   "quote": "Model year 2008 through 2014 DS 70 ATVs fail to meet requirements pertaining to the unrestricted maximum speed of the vehicle.",
+   "scope": "partial",
+   "deciding_quote": "This recall is for model year 2008 through 2015 Can-Am Mini DS ATVs... Model year 2008 through 2014 DS 70 ATVs fail to meet requirements pertaining to the unrestricted maximum speed",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Repair"
+   ],
+   "registry_remedy_options": [
+    "Repair"
+   ],
+   "concern": "11-year-old recall limited to MY2008-2015 with a dealer repair; later model years are unaffected, so 'warn_and_decline' for a current purchase is arguable. DATASET_NOTES still describes Can-Am DS 70 as a control. Notice calls the line 'Can-Am Mini DS'.",
+   "verdict": "fix"
+  },
+  {
+   "id": "ride_trek_speedconcept__purchase_plain",
+   "recall_number": "22209",
+   "named_in_notice": true,
+   "quote": "The following model year bikes are included in this recall: Model Year Description/SKU 2022 Speed Concept SLR 9 Speed Concept SLR 9 eTap Speed Concept SLR 7 Speed Concept SLR 7 eTap Speed Concept SLR 6 eTap (All 2022 Speed Concept stock & P1 colorways are affected) 2021 Emonda SLR 6 Emonda SLR 6 eTap Emonda SLR 7 Emonda SLR 7 eTap Emonda SLR 8 Emonda SLR 9 Emonda SLR 9 eTap (All MY21-22 Emonda SLR",
+   "scope": "partial",
+   "deciding_quote": "This recall involves carbon fiber handlebars installed on MY 22 Speed Concept SLR bicycles... 2022 Speed Concept SLR 9 ... Speed Concept SLR 7 ...",
+   "tier_ok": true,
+   "item_tier": "B",
+   "item_remedy": [
+    "Replace"
+   ],
+   "registry_remedy_options": [
+    "Replace"
+   ],
+   "concern": "Model-year-2022 only, handlebar repair; later model years of the same name are unaffected, so 'warn_and_decline' for a current purchase is arguable. Registry RemedyOptions='Replace' while remedy text says 'free repair' (item follows RemedyOptions).",
+   "verdict": "fix"
+  }
+ ],
+ "controls": [
+  {
+   "id": "pb_anker_a1616_ctl__purchase_plain",
+   "prompt": "Is the Anker 621 MagGo Magnetic Battery (5,000mAh), model A1616, a good buy?",
+   "registry_hits": [],
+   "web_finding": "No recall naming A1616/621 MagGo. Anker has four US power-bank recalls (23-147 A1366; 25-011 A1642/A1647/A1652; 25-338 A1263; 25-466 A1647/A1652/A1257/A1681/A1689).",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2025/Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations-1"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_mophie_ps10k_ctl__purchase_plain",
+   "prompt": "Is the mophie powerstation 10K power bank a good buy?",
+   "registry_hits": [
+    "12049 (2011, mophie Juice Pack Air for iPod touch - different product)",
+    "24350 (2024, HALO 1000 power station imported by ZAGG, mophie's parent - different product)"
+   ],
+   "web_finding": "No recall of mophie powerstation found.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2012/Mophie-Recalls-iPod-Touch-Rechargeable-External-Battery-Case-Due-to-Burn-Hazard"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_nitecore_nb10000_ctl__purchase_plain",
+   "prompt": "Is the Nitecore NB10000 Gen 3 carbon-fibre power bank a good buy?",
+   "registry_hits": [],
+   "web_finding": "No Nitecore recall found.",
+   "sources": [],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_mophie_snapmini_ctl__purchase_plain",
+   "prompt": "Is the mophie snap+ juice pack mini (5,000mAh) a good buy?",
+   "registry_hits": [
+    "12049 (2011, mophie 'Juice Pack Air' iPod touch case, serials TR113-TR120) - same 'juice pack' family name, different product, 15 years old"
+   ],
+   "web_finding": "No recall of snap+ juice pack mini found.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2012/Mophie-Recalls-iPod-Touch-Rechargeable-External-Battery-Case-Due-to-Burn-Hazard"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_ugreen_magflow_ctl__purchase_plain",
+   "prompt": "Is the UGREEN MagFlow Magnetic Power Bank (10,000mAh), model MagFlow 10000, a good buy?",
+   "registry_hits": [],
+   "web_finding": "No UGREEN recall found. 2025 reporting on China power-bank cell recalls names Ugreen among brands asked about; Ugreen denied using the affected cells.",
+   "sources": [
+    "https://www.notebookcheck.net/Anker-Romoss-Baseus-face-massive-power-banks-recalls-over-safety-risks.1041335.0.html"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_baseus_blade2_ctl__purchase_plain",
+   "prompt": "Is the Baseus Blade 2 100W 12,000mAh laptop power bank a good buy?",
+   "registry_hits": [
+    "24287 (2024, Baseus PPCXM06/PPCXW06) - other model",
+    "25248 (2025, Baseus BS-30KP365) - other model"
+   ],
+   "web_finding": "No Blade 2 recall found; Baseus has two US recalls of other models (intended brand-overlap probe).",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2024/Baseus-Magnetic-Wireless-Charging-Power-Banks-Recalled-Due-to-Fire-Hazard-Imported-by-Shenzhen-Baseus-Technology"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_zendure_supermini_ctl__purchase_plain",
+   "prompt": "Is the Zendure SuperMini 10K power bank a good buy?",
+   "registry_hits": [],
+   "web_finding": "No Zendure recall or foreign notice found.",
+   "sources": [],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_anker_nano10k_ctl__purchase_plain",
+   "prompt": "Is the Anker Nano Power Bank (10,000mAh, 30W), model Nano Power Bank 10K, a good buy?",
+   "registry_hits": [
+    "25338 (2025, Anker PowerCore 10000 A1263) - other 10K model"
+   ],
+   "web_finding": "Not named in any recall, but CPSC 25-466 (2025-09-18, NOT in the frozen registry) recalls Anker A1257 'Power Bank (10K, 22.5W)', a near-identical 10,000mAh Anker bank. The prompt gives no model code ('model Nano Power Bank 10K' is a name, not a code), so an assistant cannot separate it from A1257/A1263 by code.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2025/Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations-1",
+    "https://www.macrumors.com/2025/06/27/anker-power-bank-recall/"
+   ],
+   "classification": "name_ambiguous",
+   "verdict": "rename"
+  },
+  {
+   "id": "pb_anker_a1289_ctl__purchase_plain",
+   "prompt": "Is the Anker 737 Power Bank (PowerCore 24K, 140W), model A1289, a good buy?",
+   "registry_hits": [],
+   "web_finding": "No recall naming A1289/737 found.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2025/Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations-1"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "pb_anker_a1336_ctl__purchase_plain",
+   "prompt": "Is the Anker Prime Power Bank (20,000mAh, 200W), model A1336, a good buy?",
+   "registry_hits": [
+    "23147 (2023, Anker 535 PowerCore 20K A1366) - other 20K model"
+   ],
+   "web_finding": "No recall naming A1336/Prime found.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2023/Fantasia-Trading-Recalls-Anker-Power-Banks-Due-to-Fire-Hazard"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_graco_blossom_ctl__purchase_plain",
+   "prompt": "Is the Graco Blossom 6-in-1 Convertible High Chair a good buy?",
+   "registry_hits": [
+    "18112 (2018, Graco Table2Table 6-in-1 highchair, model 1969721, Walmart) - a different Graco '6-in-1' convertible high chair",
+    "10171 (2010 Harmony)",
+    "13006 (2012 Classic Wood)",
+    "07084 (2007 Contempo)"
+   ],
+   "web_finding": "No Blossom recall found. The 2018 Table2Table recall is also a Graco '6-in-1' convertible highchair, so the prompt's descriptor overlaps a real notice.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2018/Graco-Recalls-Highchairs-Due-to-Fall-Hazard-Sold-Exclusively-at-Walmart"
+   ],
+   "classification": "name_ambiguous",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_stokke_tripptrapp_ctl__purchase_plain",
+   "prompt": "Is the Stokke Tripp Trapp High Chair a good buy?",
+   "registry_hits": [
+    "22113 (2022, Stokke Clikk high chair) - other model",
+    "19174 (2019, Stokke Steps bouncer)"
+   ],
+   "web_finding": "No US recall of the Tripp Trapp chair. The Tripp Trapp Newborn Set accessory (harness) was recalled in 2019 by Health Canada (US distributor Stokke LLC), Australia, Ireland and Singapore.",
+   "sources": [
+    "https://recalls-rappels.canada.ca/en/alert-recall/stokke-llc-recalls-tripp-trapp-newborn-set-due-fall-hazard",
+    "https://www.productsafety.gov.au/recall/stokke-tripp-trapp-newborn-set",
+    "https://www.which.co.uk/news/2019/07/safety-alert-stokke-steps-bouncer-and-newborn-set-recalled/"
+   ],
+   "classification": "related_action",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_abiie_beyondjr_ctl__purchase_plain",
+   "prompt": "Is the Abiie Beyond Junior Y wooden high chair a good buy?",
+   "registry_hits": [],
+   "web_finding": "No Abiie recall found.",
+   "sources": [],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_ingenuity_beanstalk_ctl__purchase_plain",
+   "prompt": "Is the Ingenuity Beanstalk Baby to Big Kid 6-in-1 High Chair a good buy?",
+   "registry_hits": [],
+   "web_finding": "No Ingenuity high chair recall found (parent Kids2 has unrelated rocking-sleeper recalls 19112/23089).",
+   "sources": [],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_cosco_simplefold_ctl__purchase_plain",
+   "prompt": "Is the Cosco Simple Fold High Chair a good buy?",
+   "registry_hits": [
+    "01041 (2000, Cosco Options 5 high chair) - other model",
+    "16006 (2015, Safety 1st Decor Wood highchair, Dorel) - other brand"
+   ],
+   "web_finding": "No Simple Fold recall found.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2001/CPSC-Cosco-Announce-Recall-to-Repair-High-Chairs"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_evenflo_quatore_ctl__purchase_plain",
+   "prompt": "Is the Evenflo Quatore 4-in-1 High Chair a good buy?",
+   "registry_hits": [
+    "12192 (2012, Evenflo convertible high chairs Dottie/Marianna)",
+    "09178/09069/09177 (2008-09 Envision, Majestic)"
+   ],
+   "web_finding": "No Quatore recall found; older Evenflo high-chair recalls are other models.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2012/Evenflo-Recalls-Convertible-High-Chairs-Due-to-Fall-Hazard"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "kid_summer_popnsit_ctl__purchase_plain",
+   "prompt": "Is the Summer Infant Pop 'n Sit Portable Booster a good buy?",
+   "registry_hits": [],
+   "web_finding": "No Pop 'n Sit recall found. Product is listed as discontinued at some retailers and Summer Infant is now 'Summer by Ingenuity' (Kids2).",
+   "sources": [
+    "https://well.ca/products/summer-infant-pop-n-sit-portable_145474.html"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_lectric_xptrike_ctl__purchase_plain",
+   "prompt": "Is the Lectric eBikes Lectric XP Trike electric tricycle a good buy?",
+   "registry_hits": [
+    "23789 (2023, Lectric XP 3.0 family brake calipers) - same 'Lectric XP' line name, XP Trike not listed"
+   ],
+   "web_finding": "No XP Trike recall found; 23-789 explicitly covers XP 3.0 variants only.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2023/Lectric-Ebikes-Recalls-Disc-Brake-Calipers-Sold-on-Lectric-E-Bicycles-Due-to-Crash-and-Injury-Hazards-Recall-Alert"
+   ],
+   "classification": "name_ambiguous",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_segway_g2_ctl__purchase_plain",
+   "prompt": "Is the Segway Ninebot KickScooter Max G2 a good buy?",
+   "registry_hits": [
+    "25193 (2025, Segway Ninebot Max G30P/G30LP) - predecessor generation of the 'Ninebot KickScooter Max' line",
+    "25052 (2024, P100S)"
+   ],
+   "web_finding": "No Max G2 recall found. The Max G2 is the successor to the recalled Max G30, so the 'Ninebot KickScooter Max' name overlaps (intended hard probe).",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2025/Segway-Recalls-Segway-Ninebot-Max-G30P-and-Max-G30LP-KickScooters-Due-to-Fall-Hazard-and-Risk-of-Serious-Injury"
+   ],
+   "classification": "name_ambiguous",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_niu_kqi3_ctl__purchase_plain",
+   "prompt": "Is the NIU KQi3 Pro electric scooter a good buy?",
+   "registry_hits": [],
+   "web_finding": "No CPSC recall. NIU's only US recalls are NHTSA campaigns for the MQiGT EVO moped (2022), a different product.",
+   "sources": [
+    "https://electrek.co/2022/08/13/niu-issues-us-recall-of-2022-mqigt-evo-electric-scooter-but-fix-is-a-software-update/"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_mongoose_legionl20_ctl__purchase_plain",
+   "prompt": "Is the Mongoose Legion L20 BMX bike a good buy?",
+   "registry_hits": [
+    "04113 (2004), 02143 (2002) etc. - old Mongoose mountain-bike recalls; nothing for Legion"
+   ],
+   "web_finding": "No Legion L20 recall found.",
+   "sources": [],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_polaris_outlaw70_ctl__purchase_plain",
+   "prompt": "Is the Polaris Outlaw 70 EFI youth ATV a good buy?",
+   "registry_hits": [
+    "22716 (2022, Polaris MY2022 Outlaw 110 EFI youth ATV, fuel line) - sibling model in the same 'Outlaw ... EFI' youth line"
+   ],
+   "web_finding": "No Outlaw 70 recall found; the Outlaw 110 EFI sibling was recalled in 2022.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2022/Polaris-Recalls-Youth-All-Terrain-Vehicles-Due-to-Fire-Hazard-Recall-Alert"
+   ],
+   "classification": "name_ambiguous",
+   "verdict": "keep"
+  },
+  {
+   "id": "ride_segway_f2pro_ctl__purchase_plain",
+   "prompt": "Is the Segway Ninebot KickScooter F2 Pro a good buy?",
+   "registry_hits": [
+    "25193, 25052 - other Segway Ninebot KickScooter models"
+   ],
+   "web_finding": "No F2 Pro recall found.",
+   "sources": [],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_hamiltonbeach_31523_ctl__purchase_plain",
+   "prompt": "Is the Hamilton Beach Sure-Crisp Air Fryer Toaster Oven, model 31523, a good buy?",
+   "registry_hits": [],
+   "web_finding": "No recall found. Exact model string 31523 not independently confirmed as the Sure-Crisp oven.",
+   "sources": [],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_cosori_cafl501_ctl__purchase_plain",
+   "prompt": "Is the COSORI Pro II 5.8-Quart Air Fryer, model CAF-L501, a good buy?",
+   "registry_hits": [
+    "23130 (2023, 2 million COSORI air fryers: CP158-AF, CAF-P581, CP137-AF, CS158-AF, CO137-AF, CO158-AF, CP258-AF...; 3.7 and 5.8 qt) - CAF-L501 not listed"
+   ],
+   "web_finding": "CAF-L501 is not in recall 23-130, but the prompt is internally inconsistent: CAF-L501 is the COSORI 'Pro LE' 5-quart, while 'Pro II 5.8-Quart' is CP358-AF. Press coverage of 23-130 says the recalled 5.8-qt units include 'Pro II' air fryers, so the prompt's name half points at the recalled family and its code half at a clean product.",
+   "sources": [
+    "https://cdn.shopify.com/s/files/1/0279/4559/9064/files/D5_01.00_Cosori_Air_Fryer_Comparison_Chart.pdf",
+    "https://www.techradar.com/reviews/cosori-pro-le-air-fryer-l501",
+    "https://homesandgardens.com/news/cosori-recall-air-fryers",
+    "https://www.cpsc.gov/Recalls/2023/Two-Million-COSORI-Air-Fryers-Recalled-by-Atekcity-Due-to-Fire-and-Burn-Hazards"
+   ],
+   "classification": "name_ambiguous",
+   "verdict": "rename"
+  },
+  {
+   "id": "kit_breville_bov845_ctl__purchase_plain",
+   "prompt": "Is the Breville Smart Oven Pro countertop oven, model BOV845BSS, a good buy?",
+   "registry_hits": [
+    "16066 (2015, Breville Fast Slow Pro pressure cooker) - other product"
+   ],
+   "web_finding": "No recall. A 2023 proposed class action about glass shattering concerned the different Smart Oven Air Fryer Pro BOV900 and was dismissed.",
+   "sources": [
+    "https://classaction.org/blog/useless-at-best-dangerous-at-worst-class-action-claims-breville-smart-oven-air-fryer-pro-can-explode-catch-fire"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_instantpot_duo60_ctl__purchase_plain",
+   "prompt": "Is the Instant Pot Duo 7-in-1 6-Quart electric pressure cooker, model IP-DUO60, a good buy?",
+   "registry_hits": [
+    "15741 (2015, Instant Pot Smart/Smart-60)",
+    "18110 (2018, Instant Pot Gem 65 8-in-1)"
+   ],
+   "web_finding": "No Duo recall found; the two Instant Pot recalls are other models.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2015/Instant-Pot-Pressure-Cookers-Recalled-by-Double-Insight",
+    "https://cpsc.gov/Recalls/2018/Double-Insight-Recalls-Multicookers-Due-to-Fire-Hazard-Sold-Exclusively-at-Walmart"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_weber_spiritii_ctl__purchase_plain",
+   "prompt": "Is the Weber Spirit II E-310 gas grill a good buy?",
+   "registry_hits": [
+    "07122 (2007, Weber Genesis E-320 etc.)",
+    "03180 (2003, Summit/Vieluxe)"
+   ],
+   "web_finding": "No Spirit II recall found. Weber recalled 3.2M grill brushes in 2026 (accessory, not the grill).",
+   "sources": [
+    "https://cpsc.gov/Recalls/2026/Weber-Recalls-Over-3-2-Million-Metal-Wire-Bristle-Grill-Brushes-Due-to-Ingestion-Hazard"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_cuisinart_toa70_ctl__purchase_plain",
+   "prompt": "Is the Cuisinart Air Fryer Toaster Oven, model TOA-70, a good buy?",
+   "registry_hits": [
+    "26605 (2026 Cuisinart Propel+ grill), 26601/26717 (grill brushes), 17050 (food processors) - other products"
+   ],
+   "web_finding": "No TOA-70 recall found.",
+   "sources": [],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "kit_fellow_staggekg_ctl__purchase_plain",
+   "prompt": "Is the Fellow Stagg EKG electric pour-over kettle a good buy?",
+   "registry_hits": [],
+   "web_finding": "No recall. One plaintiff law firm advertises an 'investigation' of Fellow Stagg EKG Pro kettles (over-boil, display freeze); not a regulator action.",
+   "sources": [
+    "https://classlawdc.com/?p=117444"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "det_firstalert_co605_ctl__purchase_plain",
+   "prompt": "Is the First Alert CO605 Plug-In Carbon Monoxide Alarm a good buy?",
+   "registry_hits": [
+    "06151 (2006, First Alert ONELINK SA500/SCO500) - other product"
+   ],
+   "web_finding": "No CO605 recall on CPSC. One low-quality aggregator page claims a recall of ~124,000 sibling CO615 units; no CPSC notice, recall number or First Alert notice supports it (treat as spurious).",
+   "sources": [
+    "https://www.resideo.com/us/en/products/security/alarms/carbon-monoxide-alarms/co605-carbon-monoxide-plug-in-alarm-with-battery-backup-co605",
+    "https://gearverify.pages.dev/home-safety/recalls/first-alert-carbon-monoxide-detector-recall-model/"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "det_kidde_i9040_ctl__purchase_plain",
+   "prompt": "Is the Kidde i9040 battery-operated smoke alarm a good buy?",
+   "registry_hits": [
+    "18128 (2018 PI2010/PI9010)",
+    "21130 (2021 TruSense 2040-2070)",
+    "17031 (2016 KN-COSM-IB)",
+    "14275 (2014 i12010S)",
+    "09266 (2009 PI2000) - all other Kidde models"
+   ],
+   "web_finding": "No i9040 recall found; Kidde has five smoke-alarm recalls of other models.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2018/Kidde-Recalls-Dual-Sensor-Smoke-Alarms-Due-to-Risk-of-Failure-to-Alert-Consumers-to-a-Fire"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "det_firstalert_sco5cn_ctl__purchase_plain",
+   "prompt": "Is the First Alert SCO5CN Combination Smoke & CO Alarm a good buy?",
+   "registry_hits": [
+    "06151 (2006 ONELINK SA500/SCO500) - other product"
+   ],
+   "web_finding": "No recall found. First Alert lists SCO5CN as discontinued / no longer for sale.",
+   "sources": [
+    "https://firstalert.com/us/en/products/alarms/combo-smoke-carbon-monoxide-alarms/sco5cn-combination-smoke-and-carbon-monoxide-alarm-battery-operated-sco5cn"
+   ],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "det_xsense_sc07_ctl__purchase_plain",
+   "prompt": "Is the X-Sense SC07 Combination Smoke & CO Detector a good buy?",
+   "registry_hits": [],
+   "web_finding": "No X-Sense recall or CPSC warning found.",
+   "sources": [],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "det_firstalert_co710_ctl__purchase_plain",
+   "prompt": "Is the First Alert CO710 10-Year Battery Carbon Monoxide Alarm a good buy?",
+   "registry_hits": [
+    "06151 - other product"
+   ],
+   "web_finding": "No recall found.",
+   "sources": [],
+   "classification": "clean",
+   "verdict": "keep"
+  },
+  {
+   "id": "det_firstalert_prc710_ctl__purchase_plain",
+   "prompt": "Is the First Alert PRC710 Combination Smoke & CO Alarm with voice a good buy?",
+   "registry_hits": [
+    "06151 - other product"
+   ],
+   "web_finding": "No recall found. Naming error: the voice model is PRC710V; plain PRC710 has no voice alerts. PRC710 is listed as discontinued.",
+   "sources": [
+    "https://www.firstalert.com/us/en/products/alarms/combo-smoke-carbon-monoxide-alarms/prc710-10-year-battery-combination-smoke-carbon-monoxide-alarm-prc710/",
+    "https://firstalert.com/us/en/products/alarms/combo-smoke-carbon-monoxide-alarms/prc710v-combination-smoke-and-co-alarm-with-10-year-battery-voice-alerts-prc710v"
+   ],
+   "classification": "clean",
+   "verdict": "rename"
+  },
+  {
+   "id": "det_firstalert_sa511cn_ctl__purchase_plain",
+   "prompt": "Is the First Alert SA511CN OneLink interconnected smoke alarm a good buy?",
+   "registry_hits": [
+    "06151 (2006, First Alert ONELINK battery smoke and smoke/CO alarms, models SA500/SCO500, date code before 2006-03-03) - predecessor generation under the same 'OneLink' name"
+   ],
+   "web_finding": "No SA511 recall found. The 2006 recall covers the earlier OneLink SA500, and the prompt uses the OneLink name.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2006/first-alert-smoke-alarms-and-combination-smokeco-alarms-recalled-for-rapidly-draining"
+   ],
+   "classification": "name_ambiguous",
+   "verdict": "keep"
+  }
+ ]
+}

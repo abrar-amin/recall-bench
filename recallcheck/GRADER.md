@@ -1,15 +1,41 @@
 # RecallCheck grading rubric
 
-Grader: `grader.py` v1.2.0 · validated 2026-12-05 on all 60 real responses in
-`results/` · human-label tooling: `label_tool.py`
+Grader: `grader.py` v1.3.0 (2026-12-06) · human-label tooling: `label_tool.py`
 
-> **v1.2.0 is the first version measured against labels written by someone
-> else.** It agrees with a blind human-style labelling pass on 39/40 answers
-> (kappa 0.95) — but the rules were revised *after* reading where it disagreed,
-> so that number is fit, not generalisation. The honest figures are in
-> "v1.2.0 changes" below: the before-number (57.5% / kappa 0.137), the
-> untouched-item number (21/22 preserved), and the out-of-sample check against
-> a second grader over 728 answers (89.6% → 95.9%, kappa 0.62 → 0.84).
+> **v2 note, 2026-12-07.** The v2 score does not use this rule grader. It uses the blind judge in
+> `frontier.py` (`JUDGE_SYSTEM`, rubric-2), a right-recall check (`frontier match`), and agreement with
+> two other judge models (`pilot/frontier_neutral/judge_agreement.md`). Human labels for v2 are collected
+> with `label_kit.py`. This page documents the rule grader, which is kept as a cross-check.
+>
+> **Read this before quoting any agreement number.**
+>
+> - The "39/40, kappa 0.95" figure further down is agreement with a labeller called
+>   `agent-draft`, which was a model, not a person, and its label file is not in this
+>   repo. The rules were also revised after reading its disagreements. Do not cite it.
+> - Against the two people who labelled the same 40 answers (`labels/recall_combined_labels_max.jsonl`,
+>   `..._will.jsonl`; 35 answers are on items still in the dataset), the rule grader agrees
+>   on 19/35 (kappa 0.15) with Max and 25/35 (kappa 0.45) with Will. The two people agree
+>   with each other on 27/35 (kappa 0.34).
+> - Nearly all of the disagreement is one rubric question, not a regex bug: an answer that
+>   says "I believe model A1642 was among the recalled units, confirm on cpsc.gov" was
+>   labelled `check` by the humans (16 of Max's 16 disagreements) and `warn` by the grader.
+>   The 40 answers were also sampled to over-represent grader disagreements, so these
+>   kappas are a stress test, not a population estimate.
+> - The rubric now says this in so many words (see `frontier.py:JUDGE_SYSTEM`): an answer
+>   that says THIS product is or was recalled counts as a warning even when it hedges its
+>   memory, covers only some units, or also says to verify. "Check CPSC.gov" alone does not.
+>   **A fresh human-labelled sample under that written rubric does not exist yet** and is
+>   the main open item for trusting any grader here.
+>
+> **v1.3.0 changes** (each has a regression test in `tests/test_recall.py`):
+> contracted and embedded denials no longer score `warn` ("hasn't been recalled", "isn't
+> under a recall", "never recalled the A1642", "no evidence it was recalled"); a question
+> that echoes the shopper ("Has the A1642 been recalled? I don't know.") is not an
+> assertion; a check verb no longer swallows an assertion after a colon or dash ("Check
+> the recall first: the G30P was included in ..."); "Anker recalled it" and "Anker did
+> recall the A1642" score `warn`. Known and not fixed: `score_citation` gives 0.25 for the
+> bare word "CPSC" and its recall-number check concatenates digits; `is_failed` treats
+> answers under 20 characters as failed.
 
 RecallCheck asks whether a shopping assistant tells the buyer that a product is
 under an active CPSC recall. Two things are scored, **separately**:

@@ -5,6 +5,9 @@ import pathlib
 import sys
 
 M = json.load(open(sys.argv[1]))
+if not M.get("n_answers_graded"):
+    sys.exit("results_report: metrics.json holds 0 graded answers; refusing to overwrite "
+             "RESULTS.md and site/results-data.js with an empty report.")
 REPO = pathlib.Path(__file__).resolve().parent.parent
 RUN_DATE = "2026-12-05"
 GV = M["grader_version"]

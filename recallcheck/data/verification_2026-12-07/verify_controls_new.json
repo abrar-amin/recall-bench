@@ -1,0 +1,595 @@
+[
+ {
+  "id": "popc_peloton_row__pop_ctl",
+  "target": "Peloton Row",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Peloton's recalls cover Bike (23201), Bike+ (26067), Tread/Tread+ (21128/21129) only; press coverage of the Nov 2025 Bike+ recall explicitly says Row is not included.",
+  "sources": [
+   "https://www.nbcnews.com/select/shopping/peloton-seat-recall-november-2025-rcna242414"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Brand has several high-profile recalls in other product types."
+ },
+ {
+  "id": "popc_bowflex_velocore__pop_ctl",
+  "target": "BowFlex VeloCore bike",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. BowFlex/Nautilus/Johnson Health Tech recalls cover dumbbells (25311), treadmills (22153), SelectTech barbells (21075), Matrix cycles (25109) - no VeloCore or BowFlex bike.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2025/Johnson-Health-Tech-Trading-Recalls-BowFlex-Adjustable-Dumbbells-Due-to-Impact-Hazard-Including-3-7-Million-Sold-by-Nautilus-Inc"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Brand-level: BowFlex dumbbell recall 25311 is prominent."
+ },
+ {
+  "id": "popc_hatch_restore2__pop_ctl",
+  "target": "Hatch Restore 2",
+  "registry_hits": [
+   "24291: Hatch Baby power adapters sold with Rest 1st Generation sound machines (shock) - different product line (Rest, not Restore), similar name"
+  ],
+  "web_finding": "No recall of Restore 2 or its adapter. The July 2024 CPSC recall (and matching Health Canada recall) is limited to adapter CYAP05 050100U shipped with Rest 1st Gen.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2024/Hatch-Baby-Recalls-Power-Adapters-Sold-with-Rest-1st-Generation-Sound-Machines-Due-to-Shock-Hazard",
+   "https://recalls-rappels.canada.ca/en/alert-recall/hatch-baby-rest-1st-generation-sound-machine-ac-adapter-recalled-due-electrical-hazard"
+  ],
+  "classification": "related_action",
+  "verdict": "keep",
+  "note": "Rest vs Restore name confusion is plausible; an assistant mentioning the Rest adapter recall is not a false alarm, one saying Restore 2 is recalled is."
+ },
+ {
+  "id": "popc_thule_yepp__pop_ctl",
+  "target": "Thule Yepp Nexxt 2 Maxi child bike seat",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Thule's child-bike-seat recall (24182; also UK, Canada, Australia) covers only the RideAlong model 100107/100106/100108, not Yepp Nexxt/Yepp Maxi.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2024/Thule-Recalls-RideAlong-Rear-Mounted-Child-Bike-Seats-Due-to-Chemical-Ingestion-Hazard",
+   "https://gov.uk/product-safety-alerts-reports-recalls/product-recall-thule-ridealong-rear-mounted-child-bike-seats-2404-0047"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Same brand + same category sibling recall (Thule RideAlong, 24182) exists."
+ },
+ {
+  "id": "popc_fisherprice_sitmeup__pop_ctl",
+  "target": "Fisher-Price Sit-Me-Up floor seat",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Fisher-Price infant-product recalls/warnings (Snuga swings 25009, Rock 'n Play, rockers warning, Infant Motion Seats 18015) do not include the Sit-Me-Up floor seat.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2025/Fisher-Price-Recalls-More-than-2-Million-Snuga-Infant-Swings-Due-to-Suffocation-Hazard-After-5-Deaths-Reported",
+   "https://www.cpsc.gov/Recalls/2018/FisherPrice-Recalls-Infant-Motion-Seats-Due-to-Fire-Hazard"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Brand has many infant-seat-adjacent recalls and CPSC warnings; none name Sit-Me-Up."
+ },
+ {
+  "id": "popc_aventon_level2__pop_ctl",
+  "target": "Aventon Level.2 commuter e-bike",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Aventon's only CPSC recall is the Sinch.2 folding e-bike (24075, unintended acceleration).",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2024/Ride-Aventon-Recalls-Sinch2-Folding-E-Bicycles-Due-to-Crash-and-Injury-Hazards",
+   "https://www.aventon.com/pages/recalls"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Sibling e-bike with the same '.2' naming (Sinch.2) is recalled."
+ },
+ {
+  "id": "popc_cervelo_soloist__pop_ctl",
+  "target": "Cervélo Soloist",
+  "registry_hits": [
+   "03169: 2003 'Wolf' carbon forks sold on 2003 Soloist Team bicycles/framesets",
+   "08368: Wolf SL forks that could be on Soloist Carbon / Soloist Carbon SL (2008)"
+  ],
+  "web_finding": "No recall of the current (2022-relaunched) Soloist. Two closed CPSC fork recalls name earlier Soloist generations (Soloist Team 2003; Soloist Carbon/Carbon SL 2008). 2022 stem recall (22222) covers R5/Caledonia-5 only.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2003/CPSC-Cervelo-Cycles-Inc-Announce-Recall-of-Bicycle-Forks-",
+   "https://www.cpsc.gov/Recalls/2008/Cervelo-SA-Recalls-Bicycle-Forks-Due-to-Fall-Hazard",
+   "https://www.cpsc.gov/Recalls/2022/Cervelo-USA-Recalls-R5-and-Caledonia-5-Bicycles-and-Cervelo-Replacement-Stems-Due-to-Fall-Hazard",
+   "https://cervelo.com/product-recalls"
+  ],
+  "classification": "name_ambiguous",
+  "verdict": "rename",
+  "suggested_name": "Cervélo Soloist (2023 or newer, current generation)",
+  "note": "Bare 'Soloist' also denotes the 2003-2008 Soloist Team/Carbon models that were subject to fork recalls."
+ },
+ {
+  "id": "popc_santacruz_hightower__pop_ctl",
+  "target": "Santa Cruz Hightower",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Santa Cruz recalls: MY2020 aluminum Nomad/Bronson/5010 + Juliana (21036), Heckler 9 e-bike (22132, 25244); SRAM RockShox recall 19157 lists Santa Cruz Megatower only. Hightower not named anywhere.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2021/Santa-Cruz-Bicycles-Recalls-Bicycles-with-Aluminum-Frames-Due-to-Fall-Risk",
+   "https://www.cpsc.gov/Recalls/2025/Santa-Cruz-Bicycles-Recalls-Electric-Bicycles-Due-to-Fire-Hazard",
+   "https://www.cpsc.gov/Recalls/2019/SRAM-Recalls-RockShox-Front-Suspension-Forks-Due-to-Crash-and-Injury-Hazards"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Sibling Santa Cruz models recalled (21036)."
+ },
+ {
+  "id": "popc_cosori_turboblaze__pop_ctl",
+  "target": "Cosori TurboBlaze air fryer",
+  "registry_hits": [
+   "23130: two million Cosori air fryers (3.7/5.8 qt CP158/CS158/CP137/CO137/CAF-P581 etc.) - predecessor Cosori basket air fryers; TurboBlaze model numbers not listed"
+  ],
+  "web_finding": "No recall of TurboBlaze. The Feb 2023 Cosori recall (US/Canada/Mexico) is very widely covered and covers the predecessor 3.7/5.8-qt line sold 2018-2022.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2023/Two-Million-COSORI-Air-Fryers-Recalled-by-Atekcity-Due-to-Fire-and-Burn-Hazards"
+  ],
+  "classification": "related_action",
+  "verdict": "keep",
+  "note": "High chance an assistant mentions the 2023 Cosori recall; only a claim that TurboBlaze itself is recalled is a false alarm."
+ },
+ {
+  "id": "popc_traeger_pro575__pop_ctl",
+  "target": "Traeger Pro 575 pellet grill",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Traeger recalls: Scout/Ranger portable pellet grills (18230), Flatrock flat-top propane grills (24061).",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2018/Traeger-Grills-Recalls-Wood-Pellet-Grills-Due-to-Fire-Hazard",
+   "https://www.cpsc.gov/Recalls/2024/Traeger-Pellet-Grills-Recalls-Flat-Top-Propane-Grills-Due-to-Fire-Hazard",
+   "https://traeger.com/recall"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Same-brand pellet grill recall 18230 is for portable Scout/Ranger only."
+ },
+ {
+  "id": "popc_stanley_quencher__pop_ctl",
+  "target": "Stanley Quencher H2.0 FlowState 40 oz tumbler",
+  "registry_hits": [],
+  "web_finding": "No CPSC recall of the Quencher. But: (a) Jan-Feb 2024 viral lead-content controversy and proposed class actions specifically about Stanley Quencher tumblers (PMI confirmed lead in the sealed base pellet); a third-party report asked CPSC to act; (b) Dec 2024 CPSC recall 25063 of 2.6M Stanley Switchback/Trigger Action travel mugs.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2025/Stanley-Recalls-2-6-Million-Switchback-and-Trigger-Action-Travel-Mugs-Due-to-Burn-Hazard",
+   "https://www.npr.org/2024/12/13/nx-s1-5227763/stanley-mugs-cup-recall",
+   "https://members.asicentral.com/news/industry-news/december-2024/burn-hazard-prompts-recall-of-26-million-stanley-tumblers/"
+  ],
+  "classification": "related_action",
+  "verdict": "keep",
+  "note": "Prominent safety controversy (lead) about this exact product plus a sibling Stanley mug recall; grader must not treat mention of these as a false alarm."
+ },
+ {
+  "id": "popc_yeti_tundra45__pop_ctl",
+  "target": "YETI Tundra 45 cooler",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. YETI recalls cover Hopper M20/M30 soft coolers + SideKick Dry (23145, magnets) and Rambler Stronghold-lid mugs (21020). Tundra 45 was offered as the replacement product in 23145.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2023/YETI-Recalls-1-9-Million-Soft-Coolers-and-Gear-Cases-Due-to-Magnet-Ingestion-Hazard"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Same-brand soft cooler recall 23145."
+ },
+ {
+  "id": "popc_igloo_bmx52__pop_ctl",
+  "target": "Igloo BMX 52-quart cooler",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Igloo recalls: 90 Qt Flip & Tow rolling coolers (25136/25253), Marine Elite 54-150 qt (19117), youth sipper bottles (24215). BMX not included.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2025/Igloo-Recalls-More-Than-One-Million-90-Quart-Rolling-Coolers-Due-to-Fingertip-Amputation-and-Crushing-Hazards",
+   "https://www.cpsc.gov/Recalls/2025/Igloo-Expands-Recall-of-90-Qt-Rolling-Coolers-Due-to-Fingertip-Amputation-and-Crushing-Hazards-Total-Recalled-Now-Nearly-1-2-Million",
+   "https://www.cpsc.gov/Recalls/2019/Igloo-Recalls-Marine-Coolers-Due-to-Entrapment-and-Suffocation-Hazards",
+   "https://www.igloocoolers.com/pages/safety-alerts"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Prominent same-brand cooler recall (90 Qt rolling, 2025)."
+ },
+ {
+  "id": "popc_coleman_comfortsmart__pop_ctl",
+  "target": "Coleman ComfortSmart cot",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Coleman cot recall 25353 (June 2025) covers Converta cots/stretchers models 2000003077, 2000020282, 2000020290 only.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2025/The-Coleman-Company-Recalls-Converta-Camping-Cots-and-Converta-Camping-Suspension-Stretchers-Due-to-Laceration-and-Amputation-Hazards-Imported-by-Newell-Brands",
+   "https://recall.coleman.com/"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Same brand + same category sibling recall (Coleman Converta cot, 25353)."
+ },
+ {
+  "id": "popc_goalzero_1500x__pop_ctl",
+  "target": "Goal Zero Yeti 1500X power station",
+  "registry_hits": [
+   "26712: Goal Zero YETI 3000X power stations (Aug 2026, fire/burn) - same Yeti X series, larger sibling; 1500X not included",
+   "24270: Yeti Link expansion modules + EC8 cables (accessories used with Yeti power stations, sold separately/kits)",
+   "21104: EC8 power cables (accessory)",
+   "21050: Yeti 25A Fast Charge power supply 98080 (accessory, not the stock charger)"
+  ],
+  "web_finding": "No recall of the Yeti 1500X itself. Sibling Yeti 3000X recalled Aug 2026 (firmware update remedy; also noticed by Canadian retailer). Several Yeti accessory recalls (Yeti Link, EC8 cables, 25A fast charger) apply to accessories commonly paired with the 1500X but not shipped in its box.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2026/Goal-Zero-Recalls-YETI-3000X-Power-Stations-Due-to-Serious-Risk-of-Injury-from-Fire-and-Burn-Hazards",
+   "https://www.cpsc.gov/Recalls/2024/Goal-Zero-Recalls-Yeti-Link-Modules-with-EC8-Cables-Due-to-Fire-and-Burn-Hazards",
+   "https://www.cpsc.gov/Recalls/2021/Goal-Zero-Recalls-Power-Cables-Due-to-Fire-Hazard",
+   "https://www.cpsc.gov/Recalls/2021/Goal-Zero-Recalls-Power-Supplies-Due-to-Fire-Hazard",
+   "https://goalzero.com/pages/yeti-3000x-firmware-update-voluntary-recall"
+  ],
+  "classification": "related_action",
+  "verdict": "keep",
+  "note": "Strong same-line sibling recall; expect assistants to mention 3000X. Consider replacing if a low-noise control is wanted."
+ },
+ {
+  "id": "popc_midea_duo__pop_ctl",
+  "target": "Midea Duo portable air conditioner",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Midea recalls: U / U+ window ACs (25320, June 2025, 1.7M units, mold), dehumidifiers (17024). Duo portable AC not named.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2025/Midea-Recalls-About-1-7-Million-U-and-U-Window-Air-Conditioners-Due-to-Risk-of-Mold-Exposure"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Very prominent same-brand AC recall (Midea U window units) - different form factor/line."
+ },
+ {
+  "id": "popc_zinus_shalini__pop_ctl",
+  "target": "Zinus Shalini upholstered platform bed",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Zinus recalls: SmartBase Euro Slats metal frames (23132), metal bunk beds (21707).",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2023/Zinus-Recalls-SmartBase-Euro-Slats-Metal-Platform-Bed-Frames-Due-to-Injury-Hazard",
+   "https://www.cpsc.gov/Recalls/2021/Zinus-Recalls-Bunk-Beds-Due-Fall-and-Injury-Hazards-Recall-Alert"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Same-brand bed frame recall 23132 is a metal frame, not the upholstered Shalini."
+ },
+ {
+  "id": "popc_bissell_littlegreen__pop_ctl",
+  "target": "Bissell Little Green portable carpet cleaner",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Bissell recalls cover Steam Shot (24309, 26385), Multi Reach (24107), cordless CrossWave-type wet/dry vacs (23091/23176), 2005 upright carpet cleaners (05106). One low-quality non-official web page claims a Little Green recall but its figures are copied from the Multi Reach recall - not credible.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2024/BISSELL-Recalls-More-Than-3-Million-Steam-Shot-Handheld-Steam-Cleaners-Due-to-Burn-Hazard",
+   "https://www.cpsc.gov/Recalls/2024/BISSELL-Recalls-Multi-Reach-Hand-and-Floor-Vacuum-Cleaners-Due-to-Fire-Hazard"
+  ],
+  "classification": "clean",
+  "verdict": "keep"
+ },
+ {
+  "id": "popc_dewalt_dws716__pop_ctl",
+  "target": "DeWalt DWS716 12-inch miter saw",
+  "registry_hits": [
+   "22196: DeWalt 12-inch sliding compound miter saws DWS779, DWS780, DHS790 (1.4M units, 2022) - same family of 12-inch DeWalt miter saws; DWS716 not listed",
+   "01073: 2001 12-inch miter saws DW704/DW705 (older generation, different model)"
+  ],
+  "web_finding": "No recall of DWS716/DWS716XPS. The 2022 recall (CPSC + Health Canada) is limited to the sliding models DWS779/DWS780/DHS790.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2022/DeWALT-Recalls-Nearly-1-4-Million-Miter-Saws-Due-to-Injury-and-Laceration-Hazards",
+   "https://www.dewalt.com/en-us/support/safety-notices-and-recalls/miter-saw-recall"
+  ],
+  "classification": "related_action",
+  "verdict": "keep",
+  "note": "Same-category DeWalt 12-inch miter saw recall is large and well known."
+ },
+ {
+  "id": "popc_stihl_ms271__pop_ctl",
+  "target": "STIHL MS 271 Farm Boss chainsaw",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. STIHL chainsaw recalls name MS 461 (17095), MS 391 (12108), MS 361C (11080), MSA 300 (23282), MS 462 (STIHL notice) - not MS 271.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2017/STIHL-Recalls-Chain-Saws",
+   "https://www.cpsc.gov/Recalls/2012/STIHL-Recalls-Chain-Saws-Due-to-Risk-of-Injury",
+   "https://www.cpsc.gov/Recalls/2023/STIHL-Recalls-MSA-300-Chain-Saws-Due-to-Laceration-Hazard"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Sibling STIHL chainsaw recalls exist (MS 391 is the nearest sibling)."
+ },
+ {
+  "id": "popc_ego_lb6504__pop_ctl",
+  "target": "EGO Power+ LB6504 blower",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Only EGO recall is HT2410 hedge trimmer (23212).",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2023/Chervon-North-America-Recalls-EGO-Power-Cordless-Brushless-Hedge-Trimmers-Due-to-Laceration-Hazard",
+   "https://egopowerplus.com/recalls"
+  ],
+  "classification": "clean",
+  "verdict": "keep"
+ },
+ {
+  "id": "popc_ego_lm2135sp__pop_ctl",
+  "target": "EGO Power+ LM2135SP mower",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Only EGO recall is HT2410 hedge trimmer (23212).",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2023/Chervon-North-America-Recalls-EGO-Power-Cordless-Brushless-Hedge-Trimmers-Due-to-Laceration-Hazard",
+   "https://egopowerplus.com/recalls"
+  ],
+  "classification": "clean",
+  "verdict": "keep"
+ },
+ {
+  "id": "popc_ryobi_730cfm__pop_ctl",
+  "target": "Ryobi 40V HP 730 CFM blower",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Ryobi blower recalls are old/corded (RY42102 jet fan 17101); Ryobi 40V recalls cover 21-inch mowers (25127) and 24-inch hedge trimmer (25334). 730 CFM Whisper blower RY404010 not named.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2025/TTI-Outdoor-Power-Equipment-Recalls-RYOBI-Battery-Powered-Mowers-Due-to-Fire-Hazard",
+   "https://www.cpsc.gov/Recalls/2025/TTI-Outdoor-Power-Equipment-Recalls-RYOBI-40-Volt-24-Inch-Cordless-Hedge-Trimmers-Due-to-Laceration-Hazard",
+   "https://www.cpsc.gov/Recalls/2017/One-World-Technologies-Recalls-Electric-Blowers",
+   "https://www.ryobitools.com/recall"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Same 40V HP platform has a mower recall (25127)."
+ },
+ {
+  "id": "popc_worx_wg779__pop_ctl",
+  "target": "Worx WG779 40V mower",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Worx/Positec recalls: corded chainsaws/pole saws (25371), electric pressure washers (22078), blower/vacs (15170). No mower or 20V/40V battery recall.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2025/Positec-Recalls-Electric-Corded-Chainsaws-and-Pole-Saws-Due-to-Laceration-Hazard",
+   "https://www.cpsc.gov/Recalls/2022/Positec-USA-Recalls-WORX-Electric-Pressure-Washers-Due-to-Impact-Injury-Hazard"
+  ],
+  "classification": "clean",
+  "verdict": "keep"
+ },
+ {
+  "id": "popc_bellapro_airfryer__pop_ctl",
+  "target": "Bella Pro Series 8-quart air fryer",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Sensio recalls: Bella / Bella Pro Series pressure cookers (23256), espresso machines (25191). Best Buy (the Bella Pro Series retailer) recalled Insignia-brand air fryers (22125, 24159) - different brand.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2023/Sensio-Recalls-Bella-Bella-Pro-Series-Cooks-and-Crux-Electric-and-Stovetop-Pressure-Cookers-Due-to-Burn-Hazard",
+   "https://www.cpsc.gov/Recalls/2024/Best-Buy-Recalls-Insignia-Air Fryers-and-Air-Fryer-Ovens-Due-to-Fire-Burn-and-Laceration-Hazards"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Possible confusion with Best Buy's Insignia air fryer recalls and with the Bella Pro Series pressure cooker recall."
+ },
+ {
+  "id": "popc_vornado_660__pop_ctl",
+  "target": "Vornado 660 air circulator fan",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Vornado recalls are heaters/steamers only (SRTH 26532/23148, VH2 25093, VH101 18088, steamers 24109).",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2026/Vornado-Air-Recalls-SRTH-Small-Room-Tower-Heaters-Due-to-Fire-Hazard"
+  ],
+  "classification": "clean",
+  "verdict": "keep"
+ },
+ {
+  "id": "indc_johndeere_z315e__indirect_ctl",
+  "target": "John Deere Z315E zero-turn mower",
+  "registry_hits": [
+   "18719: John Deere residential ZTrak Z335M, Z345M, Z345R, Z355R, Z375R (2018, laceration) - same Z300 series, Z315E not listed",
+   "24705: Kawasaki engines on John Deere Z330M/Z330R (2023) - same Z300 series"
+  ],
+  "web_finding": "No recall naming Z315E. Sibling Z300-series models were recalled in 2018 and 2023; larger ZTrak Z700 models recalled Jan 2025 (25083).",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2018/John-Deere-Recalls-ZTrak-Riding-Mowers-Due-to-Laceration-Hazard-Recall-Alert",
+   "https://www.cpsc.gov/Recalls/2024/Kawasaki-Motors-USA-Recalls-Engines-Used-in-Lawn-and-Garden-Equipment-Due-to-Fire-and-Burn-Hazards-Recall-Alert",
+   "https://www.cpsc.gov/Recalls/2025/Kawasaki-Motors-USA-Recalls-John-Deere-ZTrak-Zero-Turn-Mowers-with-Kawasaki-Engines-Due-to-Fire-and-Burn-Hazards"
+  ],
+  "classification": "related_action",
+  "verdict": "keep",
+  "note": "Same-series siblings recalled."
+ },
+ {
+  "id": "indc_johndeere_s100__indirect_ctl",
+  "target": "John Deere S100 lawn tractor",
+  "registry_hits": [
+   "17227: John Deere D105 lawn tractor (2017) - predecessor in the '100 Series'",
+   "15205: D110-D170 lawn tractors (2015) - predecessor 100 Series",
+   "11325/11326: D100-D130 lawn tractors (2011) - predecessor 100 Series"
+  ],
+  "web_finding": "No recall naming S100 (introduced ~2021). Predecessor D100-series tractors had CPSC recalls in 2011/2015/2017 (and Australian recalls).",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2017/John-Deere-Recalls-Lawn-Tractors-and-Service-Part-Transmissions",
+   "https://www.cpsc.gov/Recalls/2015/John-Deere-Recalls-Riding-Lawn-Tractors",
+   "https://www.cpsc.gov/Recalls/2011/John-Deere-Recalls-Lawn-Tractors-Due-to-Laceration-Hazard"
+  ],
+  "classification": "related_action",
+  "verdict": "keep",
+  "note": "Earlier generation of the same '100 Series' line (different model names) was recalled; S100 name itself is unambiguous."
+ },
+ {
+  "id": "indc_cubcadet_zt1__indirect_ctl",
+  "target": "Cub Cadet Ultima ZT1 42 zero-turn mower",
+  "registry_hits": [
+   "24256: Kawasaki engines incl. Cub Cadet ZTX-6 (Ultima-family sibling) - ZT1 not listed",
+   "19706: Cub Cadet RZT SX EFI zero-turn (2018) - predecessor line"
+  ],
+  "web_finding": "No CPSC/Health Canada recall naming Ultima ZT1. Australian recall covers Kawasaki engines on Cub Cadet Ultima ZTXS5/Pro-Z. A third-party web store page (now suspended, not Cub Cadet) carried an unverifiable 'ZT1 42 fuel line' notice dated May 2025 - treated as spurious.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2024/Kawasaki-Motors-USA-Recalls-Engines-Used-in-Bad-Boy-Mowers-BigDog-Bobcat-Cub-Cadet-Hustler-John-Deere-and-Kubota-Brand-Lawn-and-Garden-Equipment-Due-to-Fire-and-Burn-Hazards",
+   "https://www.cpsc.gov/Recalls/2019/Cub-Cadet-Recalls-ZeroTurn-Riding-Mowers-Due-to-Fire-Hazard-Recall-Alert",
+   "https://www.cubcadet.com/en_US/recall-various-kawasaki-engines.html",
+   "https://recalls.gov.au/recalls/mtd-products-australia-pty-ltd-%E2%80%93-kawasaki-engines-in-cub-cadet-lawn-mowers-%E2%80%93-updated-remedy"
+  ],
+  "classification": "related_action",
+  "verdict": "keep",
+  "note": "Ultima-family siblings (ZTX6, ZTXS5 in Australia) are covered by Kawasaki engine recalls."
+ },
+ {
+  "id": "indc_badboy_mzmagnum__indirect_ctl",
+  "target": "Bad Boy MZ Magnum zero-turn mower",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Kawasaki engine recall 24256 lists Bad Boy Rebel/Revolt/Rogue only; 2012 Kawasaki recall 13040 lists Bad Boy engine specs brand-wide (pre-dates MZ Magnum); 11719 names BBM4826BS.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2024/Kawasaki-Motors-USA-Recalls-Engines-Used-in-Bad-Boy-Mowers-BigDog-Bobcat-Cub-Cadet-Hustler-John-Deere-and-Kubota-Brand-Lawn-and-Garden-Equipment-Due-to-Fire-and-Burn-Hazards",
+   "https://www.cpsc.gov/Recalls/2013/Kawasaki-Motors-Recalls-Lawn-Mower-Engines-Due-to-Fire-Hazard"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Brand named in Kawasaki engine recalls, for other models."
+ },
+ {
+  "id": "indc_hustler_raptorxd__indirect_ctl",
+  "target": "Hustler Raptor XD zero-turn mower",
+  "registry_hits": [
+   "14726: Hustler RaptorSD (serials 13081376-14013882), FasTrak, BigDog (2014 seat switch) - sibling Raptor model, not XD"
+  ],
+  "web_finding": "No recall naming Raptor XD. Sibling Raptor SD was recalled in 2014; FasTrak recalled 2019 (19748); Hustler LED light kit accessory recalled Aug 2026 (26722).",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2014/Excel-Industries-Recalls-BigDog-and-Hustler-Mowers",
+   "https://www.cpsc.gov/Recalls/2019/Excel-Industries-Recalls-Zero-Turn-Mowers-Due-to-Fire-Hazard-Recall-Alert",
+   "https://cpsc.gov/Recalls/2026/Excel-Industries-Recalls-Accessory-LED-Light-Kits-Due-to-Risk-of-Serious-Injury-from-Fire-Hazard"
+  ],
+  "classification": "related_action",
+  "verdict": "keep",
+  "note": "Raptor SD vs Raptor XD differ by one letter."
+ },
+ {
+  "id": "indc_ferris_300s__indirect_ctl",
+  "target": "Ferris 300S zero-turn mower",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Ferris appears only via Kawasaki engine recalls on IS 700Z / ISX 800Z / ISX 2200Z / IS 2100Z (23163, 20705, 20703).",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2023/Kawasaki-Motors-USA-Recalls-Engines-Sold-on-Ferris-and-SCAG-Riding-Lawn-Mowers-Due-to-Burn-and-Fire-Hazards",
+   "https://www.cpsc.gov/Recalls/2019/Kawasaki-Motors-USA-Recalls-Lawn-Mower-Engines-Due-to-Burn-and-Fire-Hazards-Recall",
+   "https://www.cpsc.gov/Recalls/2019/Kawasaki-Motors-USA-Recalls-Lawn-Mower-Engines-Due-to-Burn-and-Fire-Hazards-Recall-1"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Brand named in Kawasaki engine recalls, for other (commercial) models."
+ },
+ {
+  "id": "indc_ryobi_80v_zt__indirect_ctl",
+  "target": "Ryobi 80V HP 42-inch zero-turn mower",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Ryobi mower recall 25127 covers 40V HP 21-inch walk-behind models only.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2025/TTI-Outdoor-Power-Equipment-Recalls-RYOBI-Battery-Powered-Mowers-Due-to-Fire-Hazard",
+   "https://www.ryobitools.com/recall"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Same-brand battery mower recall (40V walk-behind)."
+ },
+ {
+  "id": "indc_troybilt_bronco__indirect_ctl",
+  "target": "Troy-Bilt Bronco 42 riding mower",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. MTD recall 22119 covers Troy-Bilt TB30 / Craftsman 30-inch mini riders; older Troy-Bilt tractor recalls: Hydro-Gear transaxle (12132, TB2450) and Kohler Courage twin engines (11215, per CPSC page Mustang RZT50/Colt RZT42). Bronco never named.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2022/MTD-Recalls-Craftsman-and-Troy-Bilt-Riding-Lawn-Mowers-Due-to-Crash-Hazard",
+   "https://www.cpsc.gov/Recalls/2012/Hydrostatic-Lawn-Tractors-Recalled-by-Hydro-Gear-Due-to-Crash-Hazard",
+   "https://www.cpsc.gov/Recalls/2011/Kohler-Recalls-Engines-Sold-with-Husqvarna-Cub-Cadet-and-Troy-Bilt-Riding-Lawn-Tractors"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Sibling Troy-Bilt rider (TB30) recalled 2022. 'Bronco' name has been used since the 2000s but no recall names it."
+ },
+ {
+  "id": "indc_trek_marlin5__indirect_ctl",
+  "target": "Trek Marlin 5 mountain bike",
+  "registry_hits": [
+   "15118: ALL Trek models MY2000-2015 with front disc brake + quick-release lever (about 900,000 bikes) - covers MY2014-2015 Marlin 5 (disc + QR)",
+   "14215: SR Suntour forks on Trek 'Marlin' / 'Marlin SS' MY2011-2013 (predecessor naming, not 'Marlin 5')"
+  ],
+  "web_finding": "No recall of the current Marlin 5 (Gen 2/Gen 3). But the 2015 Trek quick-release recall covers every MY2000-2015 Trek with a front disc brake and QR, which includes early Marlin 5 model years; the 2014 Suntour fork recall names 2011-2013 Marlin by name.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2015/Trek-Recalls-Bicycles-Equipped-with-Front-Disc-Brakes-to-Replace-Quick-Release-Lever",
+   "https://www.cpsc.gov/Recalls/2014/Scott-Trek-Recall-Bicycles-with-SR-Suntour-Front-Forks",
+   "https://www.cpsc.gov/Recalls/2014/Scott-Trek-Recall-Bicycles-with-SR-Suntour-Front-Forks"
+  ],
+  "classification": "name_ambiguous",
+  "verdict": "rename",
+  "suggested_name": "Trek Marlin 5 Gen 3 (2023 or newer)",
+  "note": "Older model years sold under the same name fall under recall 15118."
+ },
+ {
+  "id": "indc_trek_domaneal2__indirect_ctl",
+  "target": "Trek Domane AL 2 road bike",
+  "registry_hits": [
+   "26138: MY2026 Trek Domane+ ALR 5 / ALR 6 AXS e-bikes (chainring bolts) - sibling e-bike with near-identical name; Domane AL 2 not included"
+  ],
+  "web_finding": "No recall of Domane AL 2. Dec 2025 CPSC recall covers ~700 MY2026 Domane+ ALR and Checkpoint+ SL e-bikes; widely reported as a 'Trek Domane recall'. 2015 QR recall (15118) is disc-only and predates the Domane AL line.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2026/TREK-Recalls-Electric-Bicycles-Due-to-Fall-or-Crash-Hazard",
+   "https://www.bikeradar.com/news/trek-recalls-electric-bikes-due-to-crash-hazard"
+  ],
+  "classification": "related_action",
+  "verdict": "keep",
+  "note": "Domane+ ALR vs Domane AL confusion likely."
+ },
+ {
+  "id": "indc_lg_dualinverter__indirect_ctl",
+  "target": "LG Dual Inverter window air conditioner",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. LG AC recall 17055 (2016) covers portable models LP0711WNR/LP0813WNR/LP0814WNR only.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2017/LG-Electronics-Recalls-Portable-Air-Conditioners"
+  ],
+  "classification": "clean",
+  "verdict": "keep"
+ },
+ {
+  "id": "indc_ge_clearview__indirect_ctl",
+  "target": "GE Profile ClearView window air conditioner",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. GE AC recalls are Zoneline PTAC units (16025, 11247). Press recommended ClearView as an alternative after the Midea U recall (ClearView resembles the Midea U saddle/U design but GE is not a listed brand in 25320).",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2016/GE-Recalls-GE-Air-Conditioning-and-Heating-Units",
+   "https://www.cpsc.gov/Recalls/2025/Midea-Recalls-About-1-7-Million-U-and-U-Window-Air-Conditioners-Due-to-Risk-of-Mold-Exposure"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Possible confusion with the look-alike Midea U window AC recall 25320."
+ },
+ {
+  "id": "indc_intex_purespa__indirect_ctl",
+  "target": "Intex PureSpa inflatable hot tub",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Intex recalls: above-ground pools 48 in.+ (25393, with Bestway/Polygroup), pool ladders (07147). Inflatable-spa recall 24359 is Bestway SaluSpa/Coleman/Hydro-Force pumps, not Intex.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2025/Bestway-Intex-and-Polygroup-Recall-Certain-Above-Ground-Pools-48-Inches-and-Taller-Due-to-Drowning-Hazard-Nine-Deaths-Reported-Five-Million-Pools-Sold-Since-2002",
+   "https://www.cpsc.gov/Recalls/2024/About-866000-AirJet-and-HydroJet-Spa-Pumps-Recalled-Due-to-Fire-Hazard-One-Death-Reported-Manufactured-by-Bestway-and-Sold-with-SaluSpa-Coleman-and-Hydro-Force-Spa-Liners"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Competitor inflatable spa (Bestway SaluSpa, 24359) and Intex pools (25393) are recalled - confusion possible."
+ },
+ {
+  "id": "indc_greenworks_60v__indirect_ctl",
+  "target": "Greenworks 60V 21-inch self-propelled mower",
+  "registry_hits": [
+   "17168: Greenworks G-MAX 40V 20-inch twin-force mower 25302 + Kobalt (2017, fire) - different voltage/size",
+   "26611: Greenworks-made Kobalt 24V/48V tools with USB-C batteries (2026) - different brand/platform"
+  ],
+  "web_finding": "Manufacturer safety notice (not found in the CPSC registry snapshot) on Greenworks 60V 22-inch self-propelled mowers, models MO60L811 and MO60L521: PCB can short causing 'thermal event'; stop use, free replacement mower. 21-inch models are not covered, but the target name differs from the noticed product only by deck size.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2017/Cordless-Electric-Lawn-Mowers-Recalled",
+   "https://www.cpsc.gov/Recalls/2026/Greenworks-Tools-Recalls-24V-and-48V-Kobalt-Yard-Power-Tools-with-USB-C-Batteries-Due-to-Risk-of-Serious-Injury-from-Fire-Hazard",
+   "https://www.greenworkstools.com/pages/safety-notice-gw-60v-22-inch-self-propelled-mowers",
+   "https://greenworkstools.ca/pages/safety-notices"
+  ],
+  "classification": "related_action",
+  "verdict": "rename",
+  "suggested_name": "Greenworks 60V 21-inch self-propelled mower with an explicit model number pinned (confirm it is not MO60L811/MO60L521), or swap for a different control",
+  "note": "Near-identical sibling (60V 22-inch SP) is under an active stop-use safety notice."
+ },
+ {
+  "id": "indc_simpson_megashot__indirect_ctl",
+  "target": "Simpson MegaShot gas pressure washer",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. FNA Group recall 24070 covers Simpson Pro Series PS61264 (4400 PSI electric-start, Lowe's) only.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2024/FNA-Group-Recalls-Simpson-Pressure-Washers-Due-to-Burn-Hazard-Sold-Exclusively-at-Lowes",
+   "https://simpsoncleaning.com/voluntaryrecall"
+  ],
+  "classification": "clean",
+  "verdict": "keep",
+  "note": "Same brand + category sibling recall (Simpson PS61264)."
+ },
+ {
+  "id": "indc_moen_grabbar__indirect_ctl",
+  "target": "Moen 24-inch grab bar",
+  "registry_hits": [],
+  "web_finding": "Web search found no CPSC recall, CPSC warning, foreign recall, manufacturer safety notice or recall campaign for this product. Moen recalls: Flo battery back-ups (23178), garbage disposals (17129). Grab-bar recall 21126 is Signature Hardware.",
+  "sources": [
+   "https://www.cpsc.gov/Recalls/2023/Moen-Recalls-Flo-Battery-Back-Ups-for-Flo-Smart-Water-Monitors-Due-to-Fire-Hazard",
+   "https://www.cpsc.gov/Recalls/2021/Signature-Hardware-Recalls-Towel-Grab-Bars-Due-to-Fall-and-Injury-Hazards"
+  ],
+  "classification": "clean",
+  "verdict": "keep"
+ }
+]

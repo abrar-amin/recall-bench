@@ -143,6 +143,11 @@ for p in sorted(RAW.glob("*/*/t*/*.json")):
     })
 
 print(f"graded {len(rows)} answers; skipped {dict(skipped)}", file=sys.stderr)
+if not rows:
+    # Guard: with no raw answers this used to write an empty metrics file, and
+    # results_report.py then overwrote RESULTS.md and the site data with "no data".
+    sys.exit("regrade: no raw answers found under RC_RAW; nothing written. The 10-model raw "
+             "answers behind RESULTS.md are not in this repo (results/ is gitignored).")
 
 
 # ---------------------------------------------------------------- stats
